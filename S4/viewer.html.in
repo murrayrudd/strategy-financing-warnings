@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategy financing warnings | Independent test explorer</title>
+<style>
+:root{--navy:#132e3e;--teal:#00675e;--gray:#48606f;--line:#c8d4d4;--light:#edf4f2;--warn:#893717}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:var(--navy);font:15px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1140px;margin:auto;padding:28px 28px 46px}header{border-top:4px solid var(--teal);padding:18px 0 5px} .small,.eyebrow{font:bold 11.5px/1.35 "Segoe UI",Arial,sans-serif;letter-spacing:1.05px;text-transform:uppercase;color:var(--teal)}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.6px;line-height:1.18;margin:10px 0 8px}h1{font-size:clamp(30px,4.3vw,43px)}h2{font-size:23px}p{margin:6px 0 13px;max-width:87ch} .muted,small,footer{color:var(--gray);font-size:13px}.controls,.band,.pair{display:grid;gap:14px}.controls{grid-template-columns:1.4fr 1fr 1fr auto;align-items:end;background:var(--navy);padding:16px 20px;border-radius:9px;color:white}.controls label{color:#e7efee}label{display:block;font-size:13px;font-weight:650}select,button{font:inherit;font-weight:500;border-radius:5px;padding:9px 8px;border:1px solid var(--line);background:white;color:var(--navy);max-width:100%;cursor:pointer}select{width:100%;margin-top:5px;font-size:15px}button{background:none;color:white;font-size:15px}button:hover{background:#2e4957}select:focus-visible,button:focus-visible{outline:3px solid #eea643}
+#desc{margin:10px 0 16px}.band{grid-template-columns:1fr 1fr 1fr;margin:14px 0}.panel,.band>div{background:white;border-radius:8px;border:1px solid var(--line);padding:18px 20px;min-width:0}.band>div{border-top:3px solid var(--teal)}.band strong{display:block;font:600 32px/1.35 Georgia;color:var(--navy)}.band strong.caution,.caution{color:var(--warn)}.pair{grid-template-columns:1fr 1fr;margin-bottom:14px}.panel h2{margin-top:0}.panel>p:last-child{margin-bottom:0}.strip{padding:13px 18px;margin:10px 0 14px;border-left:4px solid var(--teal);background:#e1eeea}.strip.alert{background:#faf0e3;border-left-color:var(--warn)}.strip p{margin:0;max-width:100ch}
+.scroll{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;padding:7px 8px;border-bottom:1px solid #dbe4e4}th{color:var(--gray);font-size:12px;line-height:1.22}td:first-child,th:first-child{text-align:left}tbody tr:nth-child(even){background:#f2f6f5}tbody tr:last-child td{border-bottom:none}td{white-space:nowrap}td:last-child{font-weight:600}.big{margin-top:14px}.row{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}.row select{width:auto}.barline{display:grid;grid-template-columns:91px 1fr 63px;gap:10px;align-items:center;margin:6px 0;font-size:13.5px}.barline strong{text-align:right}.bar{height:10px;background:#e4eae8;overflow:hidden}.bar span{display:block;height:100%;background:var(--teal)}.bar.pooled span{background:#586f7b}.bar.never span{background:#998364}.subtitle{font-weight:600;font-size:14px;margin:14px 0 9px}footer{padding-top:18px}summary{font-weight:600;cursor:pointer}details{margin-top:18px}details p{max-width:98ch}#scenario{font-size:14px}#test{font-size:13px}.loose{margin-top:16px}#policyTable{min-width:785px}
+@media(max-width:830px){.pair{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.band{gap:8px}.band>div{padding:12px}.band strong{font-size:24px}main{padding:15px}.band small{font-size:12px}}@media(max-width:600px){.controls,.band{grid-template-columns:1fr}.band strong{display:inline-block;margin:1px 12px 1px 0}.small{display:block}.panel{padding:15px}td,th{padding:7px 5px}table{font-size:13px}.controls{gap:9px;padding:14px}.band>div{padding:9px 14px}.controls label{font-size:12px}select{font-size:14px}}
+@media print{main{padding:0}.controls{background:white;color:var(--navy);padding:0}.controls label{color:var(--navy)}button{display:none}.panel,.band,.strip{break-inside:avoid}.scroll{overflow:visible}#policyTable{font-size:11px;min-width:0}th{font-size:11px}*{print-color-adjust:exact}body{background:white}}
+</style>
+<main><header><div class="eyebrow">Futures Insight Research &nbsp; / &nbsp; Paper 1 &nbsp; / &nbsp; Step 4</div>
+<h1>Strategy financing warnings</h1>
+<p>Compare the dated cash rule with a pooled liquidity benchmark on the same simulated markets.</p></header>
+<div class="controls">
+<label>Market and financing design<select id="family"><option value="ordinary">Ordinary markets</option><option value="cascade">Rapid cascade</option><option value="dislocated">Delayed market access</option><option value="governance">Slower approvals and settlement</option><option value="regime">New price process</option><option value="contingent">New financing policy</option></select></label>
+<label>Warning objective<select id="event"><option value="pay">Payment shortfall</option><option value="sale">Large Bitcoin sale</option></select></label>
+<label>Extra reporting delay<select id="lag"><option value="0">Usual schedule</option><option value="7">7 days later</option><option value="14">14 days later</option></select></label>
+<button id="reset">Reset</button></div>
+<p id="desc" class="muted"></p>
+<section id="result" aria-live="polite"><div class="band" id="band"></div>
+<div id="status" class="strip"></div></section>
+<div class="pair"><section class="panel"><h2>Warnings and workload</h2>
+<div class="scroll"><table><thead><tr><th>Event measure</th><th>Pooled</th><th>Dated</th></tr></thead><tbody id="outcomes"></tbody></table></div>
+<p class="muted loose" id="about"></p></section>
+<section class="panel"><h2>Cost of a missed event</h2>
+<div class="row"><label>Units per missed or late event &nbsp;<select id="weight"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>7.5</option><option>10</option><option>15</option><option>20</option></select></label></div>
+<p class="subtitle">Loss per case · lower is better</p><div id="bars"></div>
+<p id="scenario"></p><p class="muted">One false alarm costs 1 unit, each opening 0.10 and each renewal an extra 0.15. Changing this weight only updates these bars. The thresholds stay fixed.</p>
+<div class="subtitle">Three independent replications at 5 units</div>
+<table><thead><tr><th>Replication</th><th>Actual</th><th>Equal workload</th></tr></thead><tbody id="reps"></tbody></table>
+<p id="test" class="muted"></p></section></div>
+<section class="panel big"><h2>How financing policy affects the comparison</h2>
+<p class="muted" id="polnote"></p>
+<div class="scroll"><table id="policyTable"><thead><tr><th>Policy</th><th>Events</th><th>Dated<br>caught</th><th>Loss<br>difference</th><th>Without<br>policy</th><th>Payment<br>stops</th><th>Preferred<br>omissions</th><th>New shares<br>millions</th><th>Bitcoin<br>sold</th></tr></thead>
+<tbody id="policy"></tbody></table></div>
+<p class="muted loose">Financial columns show stop and omission counts and median new common shares and BTC sold through the study end or an earlier stop. Issuance measures dilution pressure. Stopped cases have less time to issue or sell. Reporting delays change what analysts see. Financing behavior stays fixed.</p></section>
+<details class="panel"><summary>Definitions, audit and limits</summary>
+<p>Reviews start on 2026-12-16 and continue each Friday through 2028-09-08. A review remains open for 90 days. Each objective allows three openings per case. Useful notice is 7–90 days before a distinct event. A sale episode starts at 1% of holdings reported at the start of a trailing 90-day window. A payment stop is the first uncovered required payment. Preferred omissions count separately.</p>
+<p>The paired test requires at least 100 event markets and 100 alerted markets for each rule per replication. Each loss difference must be negative in all three replications, with the combined upper 95% interval endpoint below zero at actual and equal expected workloads. Each bootstrap keeps entire markets together. Matching reduces the more active rule’s workload by taking an outcome-independent share of whole cases. The policy exclusion check is separate. Neither objective passed every condition for a broad claim.</p>
+<p>The results use the original fitting and test seeds with two documented technical corrections for cent rounding at the inventory limit and percentages at zero holdings. No independent test outcomes informed model fitting. The figures describe simulations under the stated design. They do not estimate current company risk or market probabilities.</p></details>
+<footer>2026-12-16 research cutoff &nbsp; · &nbsp; Independent simulation tests &nbsp; · &nbsp; Offline research copy &nbsp; · &nbsp; v01</footer></main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const labels={near:'91-day plan',late:'Plan for 75% exercise',year:'365-day plan',ramp:'Gradual annual plan',release:'Release reserve excess',last_day:'Last-day sale authority',late_receipt:'Later sale settlement',paced:'Gradual plan with sales',wait20:'Wait up to 20 sessions',restore:'Restore reserve',retire:'Fund STRC repurchases',dual:'Issue common and STRC',contingent:'New contingent plan'};
+const descriptions={ordinary:'Fresh markets drawn from the development distribution.',cascade:'An additional 50–80% price decline and a prolonged placement freeze.',dislocated:'Financing remains impaired after prices recover.',governance:'Approvals and settlement slow, financing access changes and assumed STRC service rises.',regime:'A switching price process with jumps changes financing conditions.',contingent:'Recent weak placement capacity triggers earlier funding under a single new policy.'};
+const num=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:0}),pct=v=>v==null?'—':(100*v).toFixed(1)+'%',sg=v=>v==null?'—':(v>=0?'+':'−')+Math.abs(v).toFixed(3),row=a=>'<tr>'+a.map(v=>'<td>'+v+'</td>').join('')+'</tr>',cell=(k,v,t,flag=false)=>'<div><span class="small">'+k+'</span><strong class="'+(flag?'caution':'')+'">'+v+'</strong><small>'+t+'</small></div>';
+const comparison=v=>v>0?'<span class="caution">'+sg(v)+'</span>':sg(v);
+function render(){
+ const f=$('family').value,e=$('event').value,d=+$('lag').value,w=+$('weight').value,filter=a=>a.family===f&&a.delay===d&&a.endpoint===e;
+ const g=data.grid.find(filter),p=data.p.filter(filter),a=p.find(r=>r.model==='basic'),b=p.find(r=>r.model==='uses');
+ $('desc').textContent=descriptions[f]+'   '+num(f==='ordinary'?3000:1500)+' markets · '+num(b.paths)+' financing cases · '+num(b.windows)+' eligible reviews.';
+ $('band').innerHTML=cell('Loss difference',sg(g.loss_delta),'95% interval ['+sg(g.lo)+', '+sg(g.hi)+']')+cell('Equal workload',sg(g.equal_delta),'95% interval ['+sg(g.equal_lo)+', '+sg(g.equal_hi)+']')+cell('Paired test at 5 units',g.status==='pass'?'Passed':'Failed',g.status==='pass'?'All three replications favored dated cash.':'An equal-workload replication reversed.',g.status!=='pass');
+ const omitted=data.omit.filter(filter);
+ const caution=g.status!=='pass'||g.exclusion_check==='reversal'||!g.within_tuning_budget;
+ $('status').className='strip'+(caution?' alert':'');
+ const detail=!omitted.length?'The single policy cannot be omitted.':g.exclusion_check==='reversal'?'Removing a policy reverses the result in at least one replication.':'The advantage survives every single-policy exclusion.';
+ $('status').innerHTML='<p><b>Negative differences favor dated cash.</b> '+detail+(!g.within_tuning_budget?' At least one replication exceeds the 1.50-review tuning limit.':'')+'</p>';
+ const metrics=[['Events','events',num],['Timely warnings','timely',num],['Share caught','recall',pct],['Missed or late','missed',num],['Reviews opened','alerts',num],['Unmatched','false',num],['Late','late',num],['Useful reviews','precision',pct],['Reviews per case','openings_per_case',v=>v.toFixed(2)]];
+ if(e==='sale')metrics.push(['Before first sale¹','earliest',pct]);
+ $('outcomes').innerHTML=metrics.map(([l,k,fmt])=>row([l,fmt(a[k]),fmt(b[k])])).join('');
+ $('about').textContent='Useful reviews give 7–90 days of notice. '+(e==='sale'?'¹ Share of all episodes warned before the first contributing sale.':'The event is an uncovered principal, interest or required operating payment.');
+ const vals=[a.burden+w*a.missed/a.paths,b.burden+w*b.missed/b.paths,w*b.events/b.paths];
+ $('bars').innerHTML=vals.map((v,i)=>'<div class="barline"><span>'+['Pooled','Dated','No review'][i]+'</span><div class="bar '+['pooled','dated','never'][i]+'"><span style="width:'+(100*v/Math.max(...vals))+'%"></span></div><strong>'+v.toFixed(3)+'</strong></div>').join('');
+ $('scenario').textContent='At the selected weight, '+['pooled cash','dated cash','no review'][vals.indexOf(Math.min(...vals))]+' has the lowest average loss.';
+ const reps=data.reps.filter(filter);
+ $('reps').innerHTML=[1,2,3].map(i=>row(['Run '+i,...['cash_vs_basic','equal_volume'].map(c=>comparison(reps.find(r=>r.rep===i&&r.contrast===c).delta))])).join('');
+ $('test').textContent='Smallest counts per replication — '+g.smallest_event_n+' markets with events, '+Math.min(g.smallest_pooled_n,g.smallest_dated_n)+' with alerts across either rule.';
+ const branches=data.pol.filter(filter),records=data.finance.filter(r=>r.family===f&&r.day===722);
+ $('polnote').textContent='At 5 units per miss, each row compares the rules within that policy. “Without policy” gives the mean difference after excluding that row from the design. '+(f==='contingent'?'Only one policy applies.':'Each row covers '+num(records[0].cases)+' markets.');
+ $('policy').innerHTML=records.map(r=>{const q=branches.filter(z=>z.policy===r.policy),po=q.find(z=>z.model==='basic'),dt=q.find(z=>z.model==='uses'),omit=omitted.find(z=>z.omit===r.policy);return row([labels[r.policy],num(dt.events),dt.events?pct(dt.timely/dt.events):'—',comparison(dt.loss-po.loss),omit?comparison(omit.delta):'—',num(r.stops),num(r.preferred_omissions),(r.median_common_issued/1e6).toFixed(2),num(r.median_BTC_sold)])}).join('');
+}
+['family','event','lag','weight'].forEach(k=>$(k).addEventListener('change',render));
+$('reset').addEventListener('click',()=>{['family','event','lag'].forEach(k=>$(k).selectedIndex=0);$('weight').value='5';render()});render();
+</script></html>

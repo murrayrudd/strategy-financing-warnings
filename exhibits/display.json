@@ -1,0 +1,1114 @@
+{
+  "1": {
+    "caption": "Contractual dates and claims on Strategy’s outstanding convertible notes.",
+    "heads": [
+      "First put",
+      "Notes",
+      "Maturity",
+      "Principal ($m)",
+      "Coupon (%)"
+    ],
+    "rows": [
+      [
+        "2027-09-15",
+        "2028",
+        "2028-09-15",
+        "1,010.000",
+        "0.625"
+      ],
+      [
+        "2028-03-01",
+        "2030B",
+        "2030-03-01",
+        "2,000.000",
+        "0.000"
+      ],
+      [
+        "2028-06-01",
+        "2029",
+        "2029-12-01",
+        "1,500.000",
+        "0.000"
+      ],
+      [
+        "2028-09-15",
+        "2030A",
+        "2030-03-15",
+        "800.000",
+        "0.625"
+      ],
+      [
+        "2028-09-15",
+        "2031",
+        "2031-03-15",
+        "603.659",
+        "0.875"
+      ],
+      [
+        "2029-06-15",
+        "2032",
+        "2032-06-15",
+        "800.000",
+        "2.250"
+      ]
+    ],
+    "width": [
+      21,
+      13,
+      21,
+      25,
+      20
+    ],
+    "note": "Amounts are face values outstanding at September 30, 2026. The two series maturing in 2030 are distinguished by A and B. The last put lies beyond the study period but can enter an annual financing plan. Source is Strategy’s third-quarter Form 10-Q, Note 6 and Part I, Item 2.",
+    "num": [
+      3,
+      4
+    ],
+    "fs": 10.05
+  },
+  "2": {
+    "caption": "Financing policies compared within each ordinary market.",
+    "heads": [
+      "Policy",
+      "Management decision"
+    ],
+    "rows": [
+      [
+        "91-day plan",
+        "Plan for full exercise. Issue common shares to cover principal entering the next 91 days."
+      ],
+      [
+        "75% exercise",
+        "Plan for three quarters of face value until final tenders are known."
+      ],
+      [
+        "Annual plan",
+        "Allow 365 days to issue enough common shares to cover all puts within the planning period."
+      ],
+      [
+        "Gradual plan",
+        "Increase the target progressively over the year, planning for 75% exercise."
+      ],
+      [
+        "Reserve transfer",
+        "Allow a transfer of available reserve excess on the due date to cover a remaining principal shortfall."
+      ],
+      [
+        "Next-day settlement",
+        "Permit a Bitcoin sale for the nearest principal payment on the last banking day. Cash arrives the next banking day."
+      ],
+      [
+        "Two-day settlement",
+        "Make the same sale but allow two banking days for receipt of the proceeds."
+      ],
+      [
+        "Gradual plan with sales",
+        "Use the gradual plan with standing authority to sell Bitcoin for the balance after attempted issuance."
+      ],
+      [
+        "Wait up to 20 sessions",
+        "Use the annual plan. Allow up to 20 trading sessions to close a gap with shares before selling Bitcoin, or sell earlier if the deadline intervenes."
+      ],
+      [
+        "Restore the reserve",
+        "Sell Bitcoin at the first trading session of the month to replace eligible draws on the reserve."
+      ],
+      [
+        "Repurchase STRC",
+        "Use Bitcoin sales to repurchase up to $100 million of STRC below $100 per share on each of the first five trading Fridays."
+      ],
+      [
+        "Two issuance channels",
+        "Offer STRC at $100 or more before issuing common stock. Allow three sessions for settlement and add the other debt payment in Appendix A."
+      ]
+    ],
+    "width": [
+      29,
+      71
+    ],
+    "note": "Each variation starts from the 91-day plan unless it specifies another starting policy. The two plans with standing sale authority can fund future principal within the planning period. Sale authority for principal and the reserve transfer are hypothetical. STRC is Strategy’s variable rate perpetual preferred stock.",
+    "num": [],
+    "fs": 10
+  },
+  "3": {
+    "caption": "Information used to decide whether to open a review.",
+    "heads": [
+      "Rule",
+      "Information available at the assessment date"
+    ],
+    "rows": [
+      [
+        "Pooled cash",
+        "Bitcoin price, drawdown, recent return, time below $35,000, put dates and amounts, the annual financing calendar, reported sales, proceeds of common issuance, combined dollar balances, months of service covered, and the pooled cash gap."
+      ],
+      [
+        "Dated cash",
+        "Pooled variables plus separate balances, reserve floor and excess, 90-day gaps at zero, half, and full exercise and, at full exercise, the debt gap, first deficit date, issuance pace, Bitcoin equivalent, and 180- and 365-day gaps."
+      ],
+      [
+        "Extended public",
+        "All dated variables plus recent placement capacity under two settlement lags, gaps that cannot be covered by new placements in time, MSTR and STRC prices, recent issuance and repurchases, and the age of the market and company information."
+      ]
+    ],
+    "width": [
+      24,
+      76
+    ],
+    "note": "The pooled and dated rules are the primary comparison. The extended model supplies the benchmark for hypothetical disclosures. MSTR is Strategy’s Class A common stock. All rules use information available by the relevant assessment date.",
+    "num": [],
+    "fs": 10.05
+  },
+  "4": {
+    "caption": "Six designs for testing the two warning rules.",
+    "heads": [
+      "Design",
+      "Markets",
+      "Conditions in the independent tests"
+    ],
+    "rows": [
+      [
+        "Ordinary",
+        "3,000",
+        "New draws under the development assumptions. Each market receives all 12 policies."
+      ],
+      [
+        "Rapid decline",
+        "1,500",
+        "An additional Bitcoin decline of 50–80% over 2–10 days, slow recovery, and 150 days without placements after the decline."
+      ],
+      [
+        "Delayed access",
+        "1,500",
+        "A 50% shock reverses within 28 days. Common issuance remains closed for 150 days and preferred issuance is impaired separately."
+      ],
+      [
+        "Slower approvals",
+        "1,500",
+        "Financing capacity varies independently of drawdowns. Conditional approvals take two days longer, settlement takes at least three days, and the STRC rate rises to 16% in February 2027."
+      ],
+      [
+        "Regime changes",
+        "1,500",
+        "A switching price process with jumps changes the relationship between Bitcoin, common stock, preferred stock, and access to financing."
+      ],
+      [
+        "New policy",
+        "1,500",
+        "A single new policy starts financing earlier after weak placement opportunities. It combines common and preferred issuance with delayed authority to sell Bitcoin."
+      ]
+    ],
+    "width": [
+      23,
+      13,
+      64
+    ],
+    "note": "Market counts include all three replications. Each market is assessed under three release schedules. Only the final design uses a single financing policy.",
+    "num": [
+      1
+    ],
+    "fs": 10.05
+  },
+  "5": {
+    "caption": "Required payments, preferred distributions, and financing by policy in 3,000 ordinary markets.",
+    "heads": [
+      "Financing policy",
+      "Payment shortfalls",
+      "Preferred omissions",
+      "Omissions, no stop",
+      "Common shares (m)",
+      "BTC sold"
+    ],
+    "rows": [
+      [
+        "91-day plan",
+        "2,307",
+        "314",
+        "314",
+        "13.60",
+        "0"
+      ],
+      [
+        "75% exercise",
+        "2,902",
+        "6",
+        "6",
+        "0.63",
+        "0"
+      ],
+      [
+        "Annual plan",
+        "945",
+        "72",
+        "72",
+        "79.34",
+        "0"
+      ],
+      [
+        "Gradual plan",
+        "2,111",
+        "41",
+        "41",
+        "40.53",
+        "0"
+      ],
+      [
+        "Reserve transfer",
+        "2,193",
+        "507",
+        "336",
+        "20.63",
+        "0"
+      ],
+      [
+        "Next-day settlement",
+        "321",
+        "1,960",
+        "1,960",
+        "32.08",
+        "29,505"
+      ],
+      [
+        "Two-day settlement",
+        "2,307",
+        "314",
+        "314",
+        "13.60",
+        "8,731"
+      ],
+      [
+        "Gradual plan with sales",
+        "4",
+        "396",
+        "396",
+        "36.05",
+        "54,258"
+      ],
+      [
+        "Wait up to 20 sessions",
+        "0",
+        "0",
+        "0",
+        "28.06",
+        "92,271"
+      ],
+      [
+        "Restore the reserve",
+        "2,307",
+        "0",
+        "0",
+        "13.60",
+        "44,713"
+      ],
+      [
+        "Repurchase STRC",
+        "2,307",
+        "253",
+        "253",
+        "13.60",
+        "11,420"
+      ],
+      [
+        "Two issuance channels",
+        "2,363",
+        "235",
+        "224",
+        "14.28",
+        "0"
+      ]
+    ],
+    "width": [
+      29,
+      13.75,
+      14,
+      14,
+      15,
+      14.25
+    ],
+    "note": "The first three numerical columns count cases. The third count identifies cases with at least one preferred omission that met all required payments. The last two columns are medians through December 7, 2028, or the first shortfall, whichever came earlier. Shares are new common shares.",
+    "num": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "fs": 9.7
+  },
+  "6": {
+    "caption": "Ordinary markets under the usual reporting schedule, 36,000 cases.",
+    "heads": [
+      "Measure",
+      "Payment, pooled",
+      "Payment, dated",
+      "Sale, pooled",
+      "Sale, dated"
+    ],
+    "rows": [
+      [
+        "Distinct events",
+        "20,067",
+        "20,067",
+        "16,887",
+        "16,887"
+      ],
+      [
+        "Reviews opened",
+        "39,650",
+        "45,611",
+        "37,446",
+        "42,654"
+      ],
+      [
+        "Timely warnings",
+        "13,005",
+        "17,779",
+        "9,525",
+        "12,038"
+      ],
+      [
+        "Events missed",
+        "7,062",
+        "2,288",
+        "7,362",
+        "4,849"
+      ],
+      [
+        "Late reviews",
+        "35",
+        "169",
+        "224",
+        "370"
+      ],
+      [
+        "False alarms",
+        "26,610",
+        "27,663",
+        "27,697",
+        "30,246"
+      ],
+      [
+        "Renewals",
+        "3,653",
+        "2,927",
+        "8,252",
+        "9,638"
+      ],
+      [
+        "Events warned (%)",
+        "64.8",
+        "88.6",
+        "56.4",
+        "71.3"
+      ],
+      [
+        "Timely reviews (%)",
+        "32.8",
+        "39.0",
+        "25.4",
+        "28.2"
+      ],
+      [
+        "Reviews per case",
+        "1.101",
+        "1.267",
+        "1.040",
+        "1.185"
+      ],
+      [
+        "Mean loss per case",
+        "1.845",
+        "1.225",
+        "1.930",
+        "1.672"
+      ]
+    ],
+    "width": [
+      32,
+      17,
+      17,
+      17,
+      17
+    ],
+    "note": "Events warned divides timely warnings by distinct events. Timely reviews divides them by all reviews opened. Late reviews count as misses. Renewals are included in reviews opened. Loss is measured in units of the false alarm cost.",
+    "num": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fs": 10.05
+  },
+  "7": {
+    "caption": "Differences in analyst loss per case in ordinary markets.",
+    "heads": [
+      "Event",
+      "Observed workloads",
+      "Equal expected workloads"
+    ],
+    "rows": [
+      [
+        "Payment shortfall",
+        "−0.620  [−0.658, −0.582]",
+        "−0.416  [−0.451, −0.381]"
+      ],
+      [
+        "Large Bitcoin sale",
+        "−0.258  [−0.273, −0.243]",
+        "−0.176  [−0.191, −0.160]"
+      ]
+    ],
+    "width": [
+      26,
+      36,
+      38
+    ],
+    "note": "Entries give dated less pooled cash with paired 95% bootstrap intervals in brackets. Intervals measure variation across simulated markets conditional on the design and fitted rules.",
+    "num": [
+      1,
+      2
+    ],
+    "fs": 10.05
+  },
+  "8": {
+    "caption": "Timing of warnings for 16,887 Bitcoin sales episodes in ordinary markets.",
+    "heads": [
+      "Review opened",
+      "Pooled (n)",
+      "Pooled (%)",
+      "Dated (n)",
+      "Dated (%)"
+    ],
+    "rows": [
+      [
+        "Before the 1% threshold",
+        "9,525",
+        "56.4",
+        "12,038",
+        "71.3"
+      ],
+      [
+        "Before the first sale",
+        "1,381",
+        "8.2",
+        "3,888",
+        "23.0"
+      ],
+      [
+        "On or after the first sale",
+        "8,144",
+        "48.2",
+        "8,150",
+        "48.3"
+      ],
+      [
+        "At least 7 days before the first sale",
+        "1,337",
+        "7.9",
+        "3,848",
+        "22.8"
+      ]
+    ],
+    "width": [
+      40,
+      15,
+      15,
+      15,
+      15
+    ],
+    "note": "All rows require a review 7–90 days before sales reach 1% of holdings. The second and third rows divide those reviews according to the first sale contributing to the episode. The final row is a subset of the second. Percentages use all episodes as the denominator.",
+    "num": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fs": 10.05
+  },
+  "9": {
+    "caption": "Differences in analyst loss across designs and additional reporting delays.",
+    "heads": [
+      "Design",
+      "Pay, usual",
+      "Pay, +7",
+      "Pay, +14",
+      "Sale, usual",
+      "Sale, +7",
+      "Sale, +14"
+    ],
+    "rows": [
+      [
+        "Ordinary",
+        "−0.620",
+        "−0.584",
+        "−0.542",
+        "−0.258",
+        "−0.261",
+        "−0.305"
+      ],
+      [
+        "Rapid decline",
+        "−0.689",
+        "−0.657",
+        "−0.624",
+        "−0.252",
+        "−0.260",
+        "−0.294"
+      ],
+      [
+        "Delayed access",
+        "−0.584",
+        "−0.543",
+        "−0.502",
+        "−0.297",
+        "−0.293",
+        "−0.330"
+      ],
+      [
+        "Slower approvals",
+        "−0.100",
+        "−0.097",
+        "−0.098†",
+        "−0.216",
+        "−0.215",
+        "−0.255"
+      ],
+      [
+        "Regime changes",
+        "−0.646",
+        "−0.598",
+        "−0.558",
+        "−0.263",
+        "−0.261",
+        "−0.303"
+      ],
+      [
+        "New policy",
+        "−1.456†",
+        "−1.424†",
+        "−1.396†",
+        "−0.198",
+        "−0.198",
+        "−0.200"
+      ]
+    ],
+    "width": [
+      23,
+      12.5,
+      12.7,
+      13.7,
+      12.9,
+      12.5,
+      12.7
+    ],
+    "note": "Values are mean losses at observed workloads, dated less pooled. The added delays are calendar days. A dagger (†) marks a failure of the equal-workload requirement, including the test of direction within each replication. Policy exclusions are tested separately.",
+    "num": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fs": 9.7
+  },
+  "10": {
+    "caption": "Review performance with additional disclosures in ordinary markets at the usual reporting dates.",
+    "heads": [
+      "Information set",
+      "Payments warned (%)",
+      "Payment loss",
+      "Sales warned (%)",
+      "Sales loss"
+    ],
+    "rows": [
+      [
+        "Extended public model",
+        "85.2",
+        "1.185",
+        "76.6",
+        "1.646"
+      ],
+      [
+        "Add settled cash for principal",
+        "89.1",
+        "1.126",
+        "77.8",
+        "1.678"
+      ],
+      [
+        "Add authority to sell for principal",
+        "93.6",
+        "1.141",
+        "29.1",
+        "2.151"
+      ],
+      [
+        "Add current financing target",
+        "88.7",
+        "1.162",
+        "47.2",
+        "2.170"
+      ],
+      [
+        "Add pending share proceeds",
+        "89.1",
+        "1.191",
+        "76.1",
+        "1.649"
+      ],
+      [
+        "All fields and current internal data",
+        "91.4",
+        "0.959",
+        "41.0",
+        "2.180"
+      ]
+    ],
+    "width": [
+      42,
+      16,
+      13,
+      16,
+      13
+    ],
+    "note": "Each of the four additions enters separately, starting from the extended public model. Percentages use distinct events as denominators. Lower mean loss per case is preferable.",
+    "num": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fs": 9.9
+  },
+  "A1": {
+    "caption": "Annual service used to estimate the reserve minimum at the opening.",
+    "heads": [
+      "Claim",
+      "Shares",
+      "Unit",
+      "Rate (%)",
+      "Annual ($m)"
+    ],
+    "rows": [
+      [
+        "STRF",
+        "12,839,689",
+        "USD",
+        "10.0",
+        "128.397"
+      ],
+      [
+        "STRC",
+        "66,777,231",
+        "USD",
+        "12.0",
+        "801.327"
+      ],
+      [
+        "STRE",
+        "7,750,000",
+        "EUR",
+        "10.0",
+        "82.956"
+      ],
+      [
+        "STRK",
+        "14,020,744",
+        "USD",
+        "8.0",
+        "112.166"
+      ],
+      [
+        "STRD",
+        "14,024,221",
+        "USD",
+        "10.0",
+        "140.242"
+      ],
+      [
+        "All preferred",
+        "",
+        "",
+        "",
+        "1,265.088"
+      ],
+      [
+        "Note interest",
+        "",
+        "",
+        "",
+        "34.595"
+      ],
+      [
+        "Annual total",
+        "",
+        "",
+        "",
+        "1,299.682"
+      ]
+    ],
+    "width": [
+      22,
+      21,
+      18,
+      16,
+      23
+    ],
+    "note": "The stated amount is 100 units of the indicated currency per preferred share. STRE is denominated in euros. Interest uses the face amounts and coupons in Table 1. Totals use unrounded values. Other debt interest is excluded.",
+    "num": [
+      1,
+      3,
+      4
+    ],
+    "fs": 10.05
+  },
+  "A2": {
+    "caption": "From the last public balance to the estimated opening, US$ millions.",
+    "heads": [
+      "Entry",
+      "USD Reserve",
+      "USD Cash"
+    ],
+    "rows": [
+      [
+        "December 13 balance",
+        "3,680.000",
+        "847.400"
+      ],
+      [
+        "STRC due December 14–16",
+        "−11.352",
+        "0.000"
+      ],
+      [
+        "Interest due December 15",
+        "−9.000",
+        "0.000"
+      ],
+      [
+        "December 16 estimate",
+        "3,659.648",
+        "847.400"
+      ],
+      [
+        "Less estimated minimum",
+        "−1,299.682",
+        "0.000"
+      ],
+      [
+        "Above minimum or generally available",
+        "2,359.966",
+        "847.400"
+      ]
+    ],
+    "width": [
+      58,
+      22,
+      20
+    ],
+    "note": "The two balances in the last row have different permitted uses. Three decimals preserve the reconciliation of scheduled amounts. The reported opening reserve is rounded to the nearest $10 million.",
+    "num": [
+      1,
+      2
+    ],
+    "fs": 10.05
+  },
+  "B1": {
+    "caption": "Selected alternatives under the ordinary design and usual reporting schedule.",
+    "heads": [
+      "Review rule",
+      "Payments warned (%)",
+      "Payment loss",
+      "Sales warned (%)",
+      "Sales loss"
+    ],
+    "rows": [
+      [
+        "Never open",
+        "0.0",
+        "2.787",
+        "0.0",
+        "2.345"
+      ],
+      [
+        "Review at every opportunity, cap of three",
+        "19.8",
+        "5.724",
+        "62.3",
+        "4.189"
+      ],
+      [
+        "Review at every opportunity, no cap",
+        "81.9",
+        "7.342",
+        "98.3",
+        "6.867"
+      ],
+      [
+        "30 consecutive days below $35,000",
+        "29.0",
+        "3.597",
+        "17.2",
+        "3.643"
+      ],
+      [
+        "Put within 90 days",
+        "81.6",
+        "2.925",
+        "30.1",
+        "4.362"
+      ],
+      [
+        "Sale in the last 28 reported days",
+        "2.4",
+        "3.751",
+        "40.6",
+        "2.195"
+      ],
+      [
+        "Scenario discovery (PRIM)",
+        "70.5",
+        "1.673",
+        "40.6",
+        "2.195"
+      ],
+      [
+        "Pooled cash",
+        "64.8",
+        "1.845",
+        "56.4",
+        "1.930"
+      ],
+      [
+        "Dated cash",
+        "88.6",
+        "1.225",
+        "71.3",
+        "1.672"
+      ]
+    ],
+    "width": [
+      40,
+      16,
+      13,
+      17,
+      14
+    ],
+    "note": "The uncapped alternative opens a new review at the first eligible assessment after expiry. All other active rules have the same limit of three reviews. Loss per case uses Eq. (2).",
+    "num": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fs": 9.85
+  },
+  "B2": {
+    "caption": "Weekly sales assessments under alternative definitions in ordinary markets.",
+    "heads": [
+      "Gross sales threshold",
+      "Eligible dates",
+      "Positive windows",
+      "Detected (%)",
+      "Flags correct (%)"
+    ],
+    "rows": [
+      [
+        "0.5%, 90 days",
+        "2,797,791",
+        "528,379",
+        "47.7",
+        "69.2"
+      ],
+      [
+        "1%, 90 days",
+        "2,797,791",
+        "375,760",
+        "50.3",
+        "51.9"
+      ],
+      [
+        "2%, 90 days",
+        "2,797,791",
+        "221,725",
+        "48.3",
+        "29.4"
+      ],
+      [
+        "5%, 90 days",
+        "2,797,791",
+        "76,923",
+        "53.6",
+        "11.3"
+      ],
+      [
+        "8,535 BTC, 90 days",
+        "2,797,791",
+        "369,424",
+        "50.0",
+        "50.7"
+      ],
+      [
+        "1%, 180 days",
+        "2,543,316",
+        "536,436",
+        "40.5",
+        "68.6"
+      ],
+      [
+        "1%, 365 days",
+        "1,824,264",
+        "526,938",
+        "30.4",
+        "77.1"
+      ]
+    ],
+    "width": [
+      28,
+      19,
+      18,
+      16,
+      19
+    ],
+    "note": "Eligible dates are counted separately within each case. Detected is the percentage of positive forward windows flagged. Flags correct is the percentage of flagged windows followed by the specified volume. Thresholds for opening reviews remain fixed. These are overlapping windows, distinct from episode counts in Table 6.",
+    "num": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "fs": 10.05
+  },
+  "C1": {
+    "caption": "Financing projections and access to the reserve in 36,000 ordinary cases.",
+    "heads": [
+      "Cash budget",
+      "Payment reviews",
+      "Payments warned (%)",
+      "Payment loss",
+      "Sales warned (%)",
+      "Sales loss"
+    ],
+    "rows": [
+      [
+        "Pooled cash",
+        "39,650",
+        "64.8",
+        "1.845",
+        "56.4",
+        "1.930"
+      ],
+      [
+        "Pooled cash with projections",
+        "26,925",
+        "56.9",
+        "1.714",
+        "56.3",
+        "1.877"
+      ],
+      [
+        "Reserve excess transferable",
+        "37,505",
+        "72.0",
+        "1.539",
+        "60.3",
+        "1.997"
+      ],
+      [
+        "Dated cash",
+        "45,611",
+        "88.6",
+        "1.225",
+        "71.3",
+        "1.672"
+      ]
+    ],
+    "width": [
+      30,
+      14,
+      16,
+      12,
+      16,
+      12
+    ],
+    "note": "Each rule has separate payment and sales thresholds. Coverage uses 20,067 shortfalls or 16,887 sales episodes. Loss per case uses observed review counts. Only the analyst’s budget changes across rows.",
+    "num": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "fs": 10.05
+  },
+  "C2": {
+    "caption": "Waiting for common issuance before selling Bitcoin under the annual plan.",
+    "heads": [
+      "Sessions",
+      "Sales episodes",
+      "Pooled before (n)",
+      "Dated before (n)",
+      "Dated before (%)",
+      "Loss gap, observed",
+      "Loss gap, equal"
+    ],
+    "rows": [
+      [
+        "0",
+        "3,752",
+        "0",
+        "0",
+        "0.0",
+        "0.097",
+        "0.188"
+      ],
+      [
+        "5",
+        "3,710",
+        "0",
+        "1,476",
+        "39.8",
+        "−0.200",
+        "−0.118"
+      ],
+      [
+        "10",
+        "3,641",
+        "1",
+        "1,914",
+        "52.6",
+        "−0.237",
+        "−0.157"
+      ],
+      [
+        "20",
+        "3,623",
+        "7",
+        "2,103",
+        "58.0",
+        "−0.258",
+        "−0.176"
+      ]
+    ],
+    "width": [
+      12,
+      14,
+      15,
+      14,
+      15,
+      15,
+      15
+    ],
+    "note": "Counts cover the annual plan in 3,000 markets. “Before” requires a timely warning preceding the first contributing sale. The last two columns give sales loss per case under dated cash less pooled cash across all 12 policies at observed and equal expected workloads. Only the waiting period in the annual plan with sale authority varies.",
+    "num": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fs": 10.05
+  }
+}

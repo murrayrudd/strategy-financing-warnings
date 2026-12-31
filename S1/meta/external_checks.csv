@@ -1,0 +1,6 @@
+name,value,unit,context,url
+strc_notional,6677.7,USD_m,Company dashboard on Dec 16. Undated live page is a cross-check only.,https://www.strategy.com/strc
+reserve,3682,USD_m,Company dashboard on Dec 16. Compatible with rounded filing.,https://www.strategy.com/
+cash,847,USD_m,Company dashboard on Dec 16. Compatible with rounded filing.,https://www.strategy.com/
+federal_reserve,2027-09-06,NY_bank_closure,Use New York Fed observed holiday dates for put notice intervals.,https://www.newyorkfed.org/aboutthefed/holiday_schedule
+events,2026-12-16,review_date,Investor schedule reviewed as context. No model dependency.,https://www.strategy.com/investor-relations/events-presentations

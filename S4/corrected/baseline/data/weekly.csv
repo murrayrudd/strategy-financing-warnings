@@ -1,0 +1,12 @@
+source,period_start,period_end,mstr_shares,mstr_net_m,mstr_btc_m,mstr_buybacks_m,mstr_cash_m,btc_bought,btc_spend_m,btc_end,strc_repurchase_shares,strc_cost_m,repurchase_from_cash_m,repurchase_interest_income_m,btc_from_cash_m,reserve_draw_m,release_upper_m,reserve_end_m,cash_end_m,preferred_room_m,common_atm_room_m,unsettled_disclosure_asof,source_note
+1005,2026-10-01,2026-10-04,92894,15.7,15.7,0,0,334,28.7,848000,740634,73.7,73.7,0,13.0,,0,4880,833.4,547.2,18828.7,2026-10-02,Stub. The $142.5m reserve use covers Sep 28 to Oct 4 and cannot be assigned to the stub.
+1013,2026-10-05,2026-10-11,125183,21.0,21.0,0,0,250,21.5,848250,1932145,192.4,,0,0.5,,0,4880,640.5,354.8,18807.6,,Source for STRC cost unassigned in use-of-cash paragraph. Cross-check against cash change only.
+1019,2026-10-12,2026-10-18,140872,22.0,22.0,0,0,267,22.1,848517,1938780,193.1,193.1,0,0.1,45.5,0,4830,447.3,1160,18785.6,,Repurchase program increase effective for reported room.
+1026,2026-10-19,2026-10-25,0,0,0,0,0,0,0,848517,2068459,204.9,204.9,0,0,,0,4830,242.4,956.8,,,No ATM or BTC purchase or sale. Q3 filing subsequently reports $956.7m remaining.
+1102,2026-10-26,2026-11-01,1178552,164.0,65.5,0,98.5,811,65.5,849327,2092035,208.2,208.2,0,0,43.4,0,4790,132.7,748.6,18621.4,2026-10-30,Preserve reported BTC rounding.
+1109,2026-11-02,2026-11-08,2051348,283.8,81.9,188.3,13.6,1036,81.9,850364,1887464,188.3,0,0,0,21.1,0,4770,146.2,560.3,18337.3,2026-11-06,Preserve reported BTC and cash rounding.
+1116,2026-11-09,2026-11-15,2087040,244.7,33.4,206.3,5.0,485,33.4,850849,2282510,228.1,0,21.8,0,18.9,0,4750,151.2,332.2,18092.4,,Interest income is a distinct repurchase funding source.
+1123,2026-11-16,2026-11-22,1925676,176.7,29.6,147.0,0,457,29.6,851305,2183747,211.8,64.8,0,0,17.6,1000,3730,1090,1120,17915.5,2026-11-20,After reallocation. Use explicit $147m repurchase attribution and keep $0.1m of issuance unmatched.
+1130,2026-11-23,2026-11-29,254144,22.8,22.8,0,0,1195,71.5,852500,2316243,227.1,227.1,0,48.7,17.1,0,3710,810.6,893.3,17892.8,,Cash financed some BTC and all STRC repurchases.
+1207,2026-11-30,2026-12-06,4371371,319.7,24.1,292.7,2.9,500,24.1,853000,3033157,292.7,0,0,0,17.2,0,3700,813.5,600.6,17572.7,2026-12-04,ATM and repurchase period excludes Sunday trades from 21 ET.
+1214,2026-12-07,2026-12-13,5548373,364.9,23.8,307.2,33.9,500,23.8,853500,3341810,307.2,0,0,0,15.7,0,3680,847.4,1290,17207.4,2026-12-11,ATM and repurchase period excludes Sunday trades from 21 ET.

@@ -1,0 +1,7 @@
+﻿Design,Markets,Conditions in the independent tests
+Ordinary,"3,000",New draws under the development assumptions. Each market receives all 12 policies.
+Rapid decline,"1,500","An additional Bitcoin decline of 50–80% over 2–10 days, slow recovery, and 150 days without placements after the decline."
+Delayed access,"1,500",A 50% shock reverses within 28 days. Common issuance remains closed for 150 days and preferred issuance is impaired separately.
+Slower approvals,"1,500","Financing capacity varies independently of drawdowns. Conditional approvals take two days longer, settlement takes at least three days, and the STRC rate rises to 16% in February 2027."
+Regime changes,"1,500","A switching price process with jumps changes the relationship between Bitcoin, common stock, preferred stock, and access to financing."
+New policy,"1,500",A single new policy starts financing earlier after weak placement opportunities. It combines common and preferred issuance with delayed authority to sell Bitcoin.

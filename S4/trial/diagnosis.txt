@@ -1,0 +1,2 @@
+cascade_1 paced market 452 day 2028-06-02 BTC price 1382.7948872217103 BTC fill 50465.240380087795 excess BTC 2.4046748876571655e-06 excess gross cents 0.3325172140082769
+cascade_1 wait20 inventory assertion passed

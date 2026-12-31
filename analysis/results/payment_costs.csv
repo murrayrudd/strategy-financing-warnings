@@ -1,0 +1,4 @@
+model,paths,events,events_first,hits_first,hits_other,alerts_first,false_first,first_late,loss_in_first_window,other_loss,full_loss
+basic,36000.0,20067.0,3978.0,0.0,13005.0,0.0,0.0,0.0,19890.0,46542.95,66432.95
+uses,36000.0,20067.0,3978.0,3712.0,14067.0,10925.0,7150.0,63.0,9572.5,34530.65,44103.15
+pooled_minus_dated,0.0,0.0,0.0,-3712.0,-1062.0,-10925.0,-7150.0,-63.0,10317.5,12012.299999999996,22329.799999999996

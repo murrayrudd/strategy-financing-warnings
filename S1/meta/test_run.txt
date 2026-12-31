@@ -1,0 +1,35 @@
+test_all_declared_payments_and_aggregation (test_ledger.FilingTests.test_all_declared_payments_and_aggregation) ... ok
+test_all_filings_vintage (test_ledger.FilingTests.test_all_filings_vintage) ... ok
+test_alternative_encumbrances (test_ledger.FilingTests.test_alternative_encumbrances) ... ok
+test_authority_and_timing (test_ledger.FilingTests.test_authority_and_timing) ... ok
+test_before_and_after_november_release (test_ledger.FilingTests.test_before_and_after_november_release) ... ok
+test_contiguous_flow_windows (test_ledger.FilingTests.test_contiguous_flow_windows) ... ok
+test_coupon_proxy (test_ledger.FilingTests.test_coupon_proxy) ... ok
+test_december_no_lookahead (test_ledger.FilingTests.test_december_no_lookahead) ... ok
+test_first_put_clock (test_ledger.FilingTests.test_first_put_clock) ... ok
+test_quarter_boundary_and_weekly_rounding (test_ledger.FilingTests.test_quarter_boundary_and_weekly_rounding) ... ok
+test_share_timing (test_ledger.FilingTests.test_share_timing) ... ok
+test_transfer_rounding (test_ledger.FilingTests.test_transfer_rounding) ... ok
+test_unique_declarations_and_totals (test_ledger.FilingTests.test_unique_declarations_and_totals) ... ok
+test_weekly_attribution (test_ledger.FilingTests.test_weekly_attribution) ... ok
+test_weekly_draw_reconciliation (test_ledger.FilingTests.test_weekly_draw_reconciliation) ... ok
+test_above_floor_first (test_ledger.LedgerTests.test_above_floor_first) ... ok
+test_authority_separate_from_floor (test_ledger.LedgerTests.test_authority_separate_from_floor) ... ok
+test_build_cap_is_gross (test_ledger.LedgerTests.test_build_cap_is_gross) ... ok
+test_direct_btc_proceeds (test_ledger.LedgerTests.test_direct_btc_proceeds) ... ok
+test_headroom_without_placement (test_ledger.LedgerTests.test_headroom_without_placement) ... ok
+test_late_issue_cannot_cure (test_ledger.LedgerTests.test_late_issue_cannot_cure) ... ok
+test_no_backdating (test_ledger.LedgerTests.test_no_backdating) ... ok
+test_no_permission_reuse (test_ledger.LedgerTests.test_no_permission_reuse) ... ok
+test_no_phantom_coins (test_ledger.LedgerTests.test_no_phantom_coins) ... ok
+test_preferred_is_distinct (test_ledger.LedgerTests.test_preferred_is_distinct) ... ok
+test_principal_and_stop (test_ledger.LedgerTests.test_principal_and_stop) ... ok
+test_program_separation_and_no_twice (test_ledger.LedgerTests.test_program_separation_and_no_twice) ... ok
+test_restoration_not_repeated (test_ledger.LedgerTests.test_restoration_not_repeated) ... ok
+test_sale_for_principal_needs_permission (test_ledger.LedgerTests.test_sale_for_principal_needs_permission) ... ok
+test_trade_settlement_and_delayed_receipt (test_ledger.LedgerTests.test_trade_settlement_and_delayed_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.054s
+
+OK

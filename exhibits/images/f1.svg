@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="478.8pt" height="181.44pt" viewBox="0 0 478.8 181.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T21:58:24.067826</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 181.44 
+L 478.8 181.44 
+L 478.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 111.890772 57.113683 
+L 218.06946 57.113683 
+L 218.06946 6.970925 
+L 111.890772 6.970925 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 235.607904 57.113683 
+L 341.786592 57.113683 
+L 341.786592 6.970925 
+L 235.607904 6.970925 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 359.325036 57.113683 
+L 465.503724 57.113683 
+L 465.503724 6.970925 
+L 359.325036 6.970925 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 111.890772 115.791379 
+L 218.06946 115.791379 
+L 218.06946 65.648621 
+L 111.890772 65.648621 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #f0f0f0; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 235.607904 115.791379 
+L 341.786592 115.791379 
+L 341.786592 65.648621 
+L 235.607904 65.648621 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #f0f0f0; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 359.325036 115.791379 
+L 465.503724 115.791379 
+L 465.503724 65.648621 
+L 359.325036 65.648621 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #f0f0f0; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 111.890772 174.469075 
+L 218.06946 174.469075 
+L 218.06946 124.326317 
+L 111.890772 124.326317 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 235.607904 174.469075 
+L 341.786592 174.469075 
+L 341.786592 124.326317 
+L 235.607904 124.326317 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 359.325036 174.469075 
+L 465.503724 174.469075 
+L 465.503724 124.326317 
+L 359.325036 124.326317 
+z
+" clip-path="url(#p5f5b4c8209)" style="fill: #ffffff; stroke: #5c5c5c; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="4.290048" y="34.482242" transform="rotate(-0 4.290048 34.482242)">Management</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(125.515339 29.529319)">Updates balances</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(130.971225 39.439383)">and obligations</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 218.543472 32.042304 
+Q 226.338458 32.042304 233.183115 32.042304 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 229.183115 30.042304 
+L 233.183115 32.042304 
+L 229.183115 34.042304 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(253.041428 24.574287)">Issues shares or</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(258.13156 34.484351)">sells Bitcoin if</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(265.031795 44.394415)">authorized</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 342.260604 32.042304 
+Q 350.05559 32.042304 356.900247 32.042304 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 352.900247 30.042304 
+L 356.900247 32.042304 
+L 352.900247 34.042304 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(378.895005 24.574287)">Applies eligible</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(379.646564 34.484351)">settled cash to</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(376.93072 44.394415)">the amount due</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="4.290048" y="93.231031" transform="rotate(-0 4.290048 93.231031)">Public record</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(121.457475 88.207015)">Weekly period ends</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(141.504108 98.117079)">on Sunday</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 218.543472 90.72 
+Q 226.338458 90.72 233.183115 90.72 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 229.183115 88.72 
+L 233.183115 90.72 
+L 229.183115 92.72 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(253.678904 83.251983)">Report released</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(263.307428 93.162047)">on the next</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(261.42058 103.072111)">banking day</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 342.260604 90.72 
+Q 350.05559 90.72 356.900247 90.72 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 352.900247 88.72 
+L 356.900247 90.72 
+L 352.900247 92.72 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(383.736232 83.251983)">Later reports</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(369.982087 93.162047)">reveal transactions</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(382.955634 103.072111)">and balances</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="4.290048" y="151.87318" transform="rotate(-0 4.290048 151.87318)">Analyst</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(129.042893 146.884711)">Reads the latest</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(130.086917 156.794775)">available report</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 218.543472 149.397696 
+Q 226.338458 149.397696 233.183115 149.397696 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 229.183115 147.397696 
+L 233.183115 149.397696 
+L 229.183115 151.397696 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(252.901764 141.929679)">Checks the next</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(256.694127 151.839743)">90 days at the</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(262.480506 161.749807)">Friday close</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 342.260604 149.397696 
+Q 350.05559 149.397696 356.900247 149.397696 
+" style="fill: none; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 352.900247 147.397696 
+L 356.900247 149.397696 
+L 352.900247 151.397696 
+z
+" style="fill: #202020; stroke: #202020; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(378.133075 141.929679)">Opens a review</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(378.722845 151.839743)">or waits for the</text>
+    <text style="font-size: 8.85px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(374.977497 161.749807)">next assessment</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5f5b4c8209">
+   <rect x="2.394" y="1.8144" width="474.012" height="177.8112"/>
+  </clipPath>
+ </defs>
+</svg>

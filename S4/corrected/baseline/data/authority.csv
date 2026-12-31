@@ -1,0 +1,14 @@
+source,observation,rule,value,unit,interpretation
+A,2026-06-29,minimum_reserve_months,12,months,Annual preferred distributions and interest at current terms. Other uses and lowering the minimum require further permission.
+A,2026-06-29,build_limit,1250,USD_m,Additional reserve building only. Separate covered draws and qualifying repurchases.
+A,2026-06-29,preferred_ceiling,1000,USD_m,All preferred classes share one program.
+A,2026-06-29,common_ceiling,1000,USD_m,Separate common program.
+cash,2026-08-23,cash_pool,1,indicator,Separate general USD pool subject to commitments and settlement.
+aug,2026-09-07,preferred_ceiling,2000,USD_m,Inclusive of prior spending.
+1019,2026-10-18,preferred_ceiling,3000,USD_m,Inclusive of prior spending.
+Q,2026-10-25,build_used,0,USD_m,Last explicit use figure. Recheck before using remaining capacity.
+Q,2026-10-25,strc_issue_floor,100,USD,Current issuance policy. Variable dividend does not imply automatic issuance.
+1123,2026-11-22,preferred_ceiling,4000,USD_m,Inclusive of prior spending.
+1123,2026-11-22,release_cap,1000,USD_m,Up to this amount. Closing pools already reflect the action. No standing reuse assumed.
+1214,2026-12-13,preferred_ceiling,5000,USD_m,Inclusive of prior spending.
+1214,2026-12-13,common_room,1000,USD_m,Unused authorization rather than executable proceeds.

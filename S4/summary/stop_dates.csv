@@ -1,0 +1,45 @@
+family,stop_day,stop_date,reason,count,median_uncovered_USD
+ordinary,0,,no stop,15933,0
+ordinary,273,2027-09-15,principal,3978,162600000
+ordinary,441,2028-03-01,principal,9283,912971587
+ordinary,455,2028-03-15,interest,5,3156250
+ordinary,533,2028-06-01,principal,3116,623330184
+ordinary,547,2028-06-15,interest,43,9000000
+ordinary,639,2028-09-15,interest,54,2500000
+ordinary,639,2028-09-15,principal,3588,632590914.5
+cascade,0,,no stop,6284,0
+cascade,273,2027-09-15,principal,2490,162600000
+cascade,441,2028-03-01,principal,5735,955849996
+cascade,455,2028-03-15,interest,3,2500000
+cascade,533,2028-06-01,principal,1955,664731859
+cascade,547,2028-06-15,interest,23,9000000
+cascade,639,2028-09-15,interest,31,2500000
+cascade,639,2028-09-15,principal,1479,701829425
+dislocated,0,,no stop,6727,0
+dislocated,273,2027-09-15,principal,1935,162600000
+dislocated,441,2028-03-01,principal,5156,940275926
+dislocated,455,2028-03-15,interest,3,1578125
+dislocated,533,2028-06-01,principal,2100,591387129
+dislocated,547,2028-06-15,interest,31,9000000
+dislocated,639,2028-09-15,interest,46,2500000
+dislocated,639,2028-09-15,principal,2002,776149465
+governance,0,,no stop,5412,0
+governance,273,2027-09-15,principal,1838,162600000
+governance,441,2028-03-01,principal,4386,911378100
+governance,533,2028-06-01,principal,3159,169078087
+governance,547,2028-06-15,interest,136,9000000
+governance,639,2028-09-15,interest,291,2500000
+governance,639,2028-09-15,principal,2778,213641520.5
+regime,0,,no stop,7585,0
+regime,273,2027-09-15,principal,1915,162600000
+regime,441,2028-03-01,principal,4799,989999927
+regime,455,2028-03-15,interest,7,2500000
+regime,533,2028-06-01,principal,1606,652600000
+regime,547,2028-06-15,interest,16,9000000
+regime,639,2028-09-15,interest,29,2500000
+regime,639,2028-09-15,principal,2043,660613950
+contingent,0,,no stop,214,0
+contingent,273,2027-09-15,principal,675,85054629.4
+contingent,441,2028-03-01,principal,313,400000000
+contingent,533,2028-06-01,principal,102,290686754
+contingent,639,2028-09-15,principal,196,258123336.5

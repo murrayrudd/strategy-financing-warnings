@@ -1,0 +1,15 @@
+Figure 1. The financing decision and the analyst’s information. Each row follows one sequence of decisions or reports. The analyst observes the latest release and current market prices. The financing policy determines what management does between releases.
+
+Figure 2. Two ways of dating a large sale. In this illustration the day 21 review gives 27 days’ notice of the threshold crossing. The first sale took place 11 days before the review. The intervals are schematic.
+
+Figure 3. Strategy’s reported USD Cash and USD Reserve at weekly closing dates in 2026. Labels show USD Cash in billions. The vertical line separates the last report before the reallocation from the first report to reflect it. Source data come from Strategy’s weekly filings.
+
+Figure 4. Percentage of uncovered payments with a timely warning on the four principal dates. Counts in parentheses are the shortfalls on each date across ordinary cases, including 54 interest shortfalls on September 15, 2028. Another 48 interest shortfalls fell on other dates.
+
+Figure 5. Settlement of a last-day Bitcoin sale against the September 2027 put. The sequence applies where management needed a sale. Counts cover all 3,000 ordinary pairs, including markets in which no sale was required. The paying agent needs the funds by 11 a.m. New York time.
+
+Figure 6. Timing of the dated cash warning relative to the first sale under each policy that generated sales. Shares are percentages of all episodes under the indicated policy. The middle segment includes reviews opened on the day of the first sale. Both categories of timely warning precede the threshold by at least seven days.
+
+Figure 7. Effect of excluding the policy that allows up to 20 trading sessions for share issuance. Points give paired differences in sales loss at the usual reporting dates. Bars show 95% intervals from resampling markets. The intervals after exclusion are descriptive. Each remaining policy receives equal weight.
+
+Figure 8. Average loss as the cost of a missed event changes in ordinary markets. The vertical line marks the weight of five used to select thresholds. The rules make the same decisions at every weight shown. A different weight changes the value assigned to those decisions.

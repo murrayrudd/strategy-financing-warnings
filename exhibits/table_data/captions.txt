@@ -1,0 +1,48 @@
+Table 1. Contractual dates and claims on Strategy’s outstanding convertible notes.
+Amounts are face values outstanding at September 30, 2026. The two series maturing in 2030 are distinguished by A and B. The last put lies beyond the study period but can enter an annual financing plan. Source is Strategy’s third-quarter Form 10-Q, Note 6 and Part I, Item 2.
+
+Table 2. Financing policies compared within each ordinary market.
+Each variation starts from the 91-day plan unless it specifies another starting policy. The two plans with standing sale authority can fund future principal within the planning period. Sale authority for principal and the reserve transfer are hypothetical. STRC is Strategy’s variable rate perpetual preferred stock.
+
+Table 3. Information used to decide whether to open a review.
+The pooled and dated rules are the primary comparison. The extended model supplies the benchmark for hypothetical disclosures. MSTR is Strategy’s Class A common stock. All rules use information available by the relevant assessment date.
+
+Table 4. Six designs for testing the two warning rules.
+Market counts include all three replications. Each market is assessed under three release schedules. Only the final design uses a single financing policy.
+
+Table 5. Required payments, preferred distributions, and financing by policy in 3,000 ordinary markets.
+The first three numerical columns count cases. The third count identifies cases with at least one preferred omission that met all required payments. The last two columns are medians through December 7, 2028, or the first shortfall, whichever came earlier. Shares are new common shares.
+
+Table 6. Ordinary markets under the usual reporting schedule, 36,000 cases.
+Events warned divides timely warnings by distinct events. Timely reviews divides them by all reviews opened. Late reviews count as misses. Renewals are included in reviews opened. Loss is measured in units of the false alarm cost.
+
+Table 7. Differences in analyst loss per case in ordinary markets.
+Entries give dated less pooled cash with paired 95% bootstrap intervals in brackets. Intervals measure variation across simulated markets conditional on the design and fitted rules.
+
+Table 8. Timing of warnings for 16,887 Bitcoin sales episodes in ordinary markets.
+All rows require a review 7–90 days before sales reach 1% of holdings. The second and third rows divide those reviews according to the first sale contributing to the episode. The final row is a subset of the second. Percentages use all episodes as the denominator.
+
+Table 9. Differences in analyst loss across designs and additional reporting delays.
+Values are mean losses at observed workloads, dated less pooled. The added delays are calendar days. A dagger (†) marks a failure of the equal-workload requirement, including the test of direction within each replication. Policy exclusions are tested separately.
+
+Table 10. Review performance with additional disclosures in ordinary markets at the usual reporting dates.
+Each of the four additions enters separately, starting from the extended public model. Percentages use distinct events as denominators. Lower mean loss per case is preferable.
+
+Table A1. Annual service used to estimate the reserve minimum at the opening.
+The stated amount is 100 units of the indicated currency per preferred share. STRE is denominated in euros. Interest uses the face amounts and coupons in Table 1. Totals use unrounded values. Other debt interest is excluded.
+
+Table A2. From the last public balance to the estimated opening, US$ millions.
+The two balances in the last row have different permitted uses. Three decimals preserve the reconciliation of scheduled amounts. The reported opening reserve is rounded to the nearest $10 million.
+
+Table B1. Selected alternatives under the ordinary design and usual reporting schedule.
+The uncapped alternative opens a new review at the first eligible assessment after expiry. All other active rules have the same limit of three reviews. Loss per case uses Eq. (2).
+
+Table B2. Weekly sales assessments under alternative definitions in ordinary markets.
+Eligible dates are counted separately within each case. Detected is the percentage of positive forward windows flagged. Flags correct is the percentage of flagged windows followed by the specified volume. Thresholds for opening reviews remain fixed. These are overlapping windows, distinct from episode counts in Table 6.
+
+Table C1. Financing projections and access to the reserve in 36,000 ordinary cases.
+Each rule has separate payment and sales thresholds. Coverage uses 20,067 shortfalls or 16,887 sales episodes. Loss per case uses observed review counts. Only the analyst’s budget changes across rows.
+
+Table C2. Waiting for common issuance before selling Bitcoin under the annual plan.
+Counts cover the annual plan in 3,000 markets. “Before” requires a timely warning preceding the first contributing sale. The last two columns give sales loss per case under dated cash less pooled cash across all 12 policies at observed and equal expected workloads. Only the waiting period in the annual plan with sale authority varies.
+

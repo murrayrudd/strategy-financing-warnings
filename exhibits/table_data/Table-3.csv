@@ -1,0 +1,4 @@
+﻿Rule,Information available at the assessment date
+Pooled cash,"Bitcoin price, drawdown, recent return, time below $35,000, put dates and amounts, the annual financing calendar, reported sales, proceeds of common issuance, combined dollar balances, months of service covered, and the pooled cash gap."
+Dated cash,"Pooled variables plus separate balances, reserve floor and excess, 90-day gaps at zero, half, and full exercise and, at full exercise, the debt gap, first deficit date, issuance pace, Bitcoin equivalent, and 180- and 365-day gaps."
+Extended public,"All dated variables plus recent placement capacity under two settlement lags, gaps that cannot be covered by new placements in time, MSTR and STRC prices, recent issuance and repurchases, and the age of the market and company information."

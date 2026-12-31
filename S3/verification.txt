@@ -1,0 +1,43 @@
+Step 3 verification  /  2026-12-16
+CPython 3.12.16. See requirements.txt for numerical packages.
+All 62 development files matched in a clean rebuild. The three supplemental
+summaries were recomputed and compared separately. All agreed.
+Older training comparison across 7 policies and 80 complete 90-day windows
+gave no count differences. The 400 comparison markets are development material.
+Independent block registry checked for distinct seeds. No independent cases generated.
+SHA-256 for LOCK.sha256  92764083bb55b514854b8c8662af0cc98eec8671bc6d88e715f10439904e21a3
+
+test_alternate_exports (test_step3.Frozen.test_alternate_exports) ... last_day 0 paths 12 at risk 1104 events 156 0 elapsed 0.1
+ok
+test_decision_reconstructs_development (test_step3.Frozen.test_decision_reconstructs_development) ... ok
+test_models (test_step3.Frozen.test_models) ... ok
+test_no_duplication (test_step3.Frozen.test_no_duplication) ... ok
+test_s2 (test_step3.Frozen.test_s2) ... ok
+test_scored_cases (test_step3.Frozen.test_scored_cases) ... ok
+test_after_stop (test_step3.TestPanel.test_after_stop) ... ok
+test_bank_holiday_quote (test_step3.TestPanel.test_bank_holiday_quote) ... ok
+test_budget_opening (test_step3.TestPanel.test_budget_opening) ... ok
+test_clock (test_step3.TestPanel.test_clock) ... ok
+test_crossing_before_stop (test_step3.TestPanel.test_crossing_before_stop) ... ok
+test_daily_and_weekly_quantity (test_step3.TestPanel.test_daily_and_weekly_quantity) ... ok
+test_due_with_cash (test_step3.TestPanel.test_due_with_cash) ... ok
+test_episode_washout (test_step3.TestPanel.test_episode_washout) ... ok
+test_groups (test_step3.TestPanel.test_groups) ... ok
+test_lag_only_changes_observer (test_step3.TestPanel.test_lag_only_changes_observer) ... ok
+test_last_alert_count (test_step3.TestPanel.test_last_alert_count) ... ok
+test_late_cost (test_step3.TestPanel.test_late_cost) ... ok
+test_new_information (test_step3.TestPanel.test_new_information) ... ok
+test_no_retagging (test_step3.TestPanel.test_no_retagging) ... ok
+test_on_deadline (test_step3.TestPanel.test_on_deadline) ... ok
+test_only_public_predictors (test_step3.TestPanel.test_only_public_predictors) ... ok
+test_open_alert_holds (test_step3.TestPanel.test_open_alert_holds) ... ok
+test_prior_known (test_step3.TestPanel.test_prior_known) ... ok
+test_public_gap_monotonicity (test_step3.TestPanel.test_public_gap_monotonicity) ... ok
+test_reconstruction (test_step3.TestPanel.test_reconstruction) ... ok
+test_same_report_opposite_stop (test_step3.TestPanel.test_same_report_opposite_stop) ... ok
+test_seeds (test_step3.TestPanel.test_seeds) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.360s
+
+OK

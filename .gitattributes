@@ -1,0 +1,3 @@
+# Preserve original line endings and archive checksums across platforms.
+* -text
+archive/*.part-* binary

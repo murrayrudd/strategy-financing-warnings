@@ -1,0 +1,5 @@
+﻿Sessions,Sales episodes,Pooled before (n),Dated before (n),Dated before (%),"Loss gap, observed","Loss gap, equal"
+0,"3,752",0,0,0.0,0.097,0.188
+5,"3,710",0,"1,476",39.8,−0.200,−0.118
+10,"3,641",1,"1,914",52.6,−0.237,−0.157
+20,"3,623",7,"2,103",58.0,−0.258,−0.176

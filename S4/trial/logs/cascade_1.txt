@@ -1,0 +1,22 @@
+near 0 paths 500 at risk 32985 events 0 5794 elapsed 0.6
+late 0 paths 500 at risk 27968 events 0 6344 elapsed 1.0
+year 0 paths 500 at risk 42410 events 0 2774 elapsed 1.2
+ramp 0 paths 500 at risk 37527 events 0 5309 elapsed 1.5
+release 0 paths 500 at risk 38046 events 0 5614 elapsed 1.9
+last_day 0 paths 500 at risk 43400 events 9138 1580 elapsed 2.2
+late_receipt 0 paths 500 at risk 32985 events 4433 5794 elapsed 2.6
+Traceback (most recent call last):
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_blocks.py", line 47, in <module>
+    if sys.argv[1]=='--block':execute_one(int(sys.argv[2]),sys.argv[3])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_blocks.py", line 15, in execute_one
+    execute(register()[i],target)
+  File "/workspace/scratch/23f5fed9e9f2/S4/frozen/independent_design.py", line 95, in execute
+    prep(tmp,p,rules,account_path=output/(name+'_financial.csv.gz'))
+  File "/workspace/scratch/23f5fed9e9f2/S4/frozen/generate.py", line 25, in prep
+    v=run(p,q)
+      ^^^^^^^^
+  File "/workspace/scratch/23f5fed9e9f2/S4/frozen/engine.py", line 415, in run
+    assert np.all(sold<=q.initial_btc+1e-6)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

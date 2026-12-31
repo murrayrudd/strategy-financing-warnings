@@ -1,0 +1,53 @@
+near 0 paths 500 at risk 32985 events 0 5794 elapsed 0.7
+late 0 paths 500 at risk 27968 events 0 6344 elapsed 0.9
+year 0 paths 500 at risk 42410 events 0 2774 elapsed 1.2
+ramp 0 paths 500 at risk 37527 events 0 5309 elapsed 1.4
+release 0 paths 500 at risk 38046 events 0 5614 elapsed 1.6
+CLIP last_day 30 2028-02-29 1.949956640601158e-08 0.034369812027160364
+CLIP last_day 40 2028-02-29 2.149754436686635e-07 0.09658827299891508
+CLIP last_day 49 2028-02-29 2.1114828996360302e-08 0.018723320796437886
+CLIP last_day 190 2028-02-29 2.000888343900442e-07 0.3290249719787208
+CLIP last_day 442 2028-02-29 3.149325493723154e-07 0.30738880804957147
+CLIP last_day 468 2028-02-29 1.226144377142191e-07 0.0881297485267664
+CLIP last_day 103 2028-05-31 1.6171543393284082e-07 0.19522761291462104
+CLIP last_day 130 2028-05-31 1.9485014490783215e-08 0.01250451614392241
+CLIP last_day 195 2028-05-31 2.391752786934376e-07 0.30329084393361566
+CLIP last_day 277 2028-05-31 9.146606316789985e-07 0.16485164292767124
+CLIP last_day 59 2028-09-14 1.3233220670372248e-06 0.32728091075589877
+CLIP last_day 228 2028-09-14 6.833579391241074e-08 0.1401317944654179
+last_day 0 paths 500 at risk 43400 events 9138 1580 elapsed 1.9
+CLIP late_receipt 30 2028-02-29 1.949956640601158e-08 0.034369812027160364
+CLIP late_receipt 40 2028-02-29 2.149754436686635e-07 0.09658827299891508
+CLIP late_receipt 49 2028-02-29 2.1114828996360302e-08 0.018723320796437886
+CLIP late_receipt 442 2028-02-29 3.149325493723154e-07 0.30738880804957147
+CLIP late_receipt 103 2028-05-31 1.6171543393284082e-07 0.19522761291462104
+CLIP late_receipt 130 2028-05-31 1.9485014490783215e-08 0.01250451614392241
+late_receipt 0 paths 500 at risk 32985 events 4433 5794 elapsed 2.1
+CLIP paced 40 2028-02-29 2.149754436686635e-07 0.09658827299891508
+CLIP paced 452 2028-06-02 2.4047185434028506e-06 0.33252325070247
+CLIP paced 59 2028-09-14 1.3233220670372248e-06 0.32728091075589877
+CLIP paced 287 2028-09-14 1.4721154002472758e-06 0.30628230378684657
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:151: RuntimeWarning: divide by zero encountered in divide
+  net28=pace*20,reported_sales28=(z[r]-z[max(t-28,0)])/hold*100,
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:152: RuntimeWarning: divide by zero encountered in divide
+  sales7=(z[r]-z[max(t-7,0)])/hold*100,
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:154: RuntimeWarning: invalid value encountered in divide
+  floor=annual_cost,gap_coins=budget['service_gap']*1.e6/(pr[d]*.999*hold)*100,
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:152: RuntimeWarning: invalid value encountered in divide
+  sales7=(z[r]-z[max(t-7,0)])/hold*100,
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:154: RuntimeWarning: divide by zero encountered in divide
+  floor=annual_cost,gap_coins=budget['service_gap']*1.e6/(pr[d]*.999*hold)*100,
+/workspace/scratch/23f5fed9e9f2/S4/corrected/panel.py:151: RuntimeWarning: invalid value encountered in divide
+  net28=pace*20,reported_sales28=(z[r]-z[max(t-28,0)])/hold*100,
+Traceback (most recent call last):
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_corrected.py", line 47, in <module>
+    if sys.argv[1]=='--block':execute_one(int(sys.argv[2]),sys.argv[3])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_corrected.py", line 15, in execute_one
+    execute(register()[i],target)
+  File "/workspace/scratch/23f5fed9e9f2/S4/corrected/independent_design.py", line 95, in execute
+    prep(tmp,p,rules,account_path=output/(name+'_financial.csv.gz'))
+  File "/workspace/scratch/23f5fed9e9f2/S4/corrected/generate.py", line 27, in prep
+    assert all(np.isfinite(a).all() for a in f.values())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

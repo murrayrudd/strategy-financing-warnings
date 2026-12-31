@@ -1,0 +1,44 @@
+BEGIN ordinary_1 0.0BEGIN cascade_1 0.0
+
+BEGINBEGIN BEGIN regime_1governance_1 0.0
+ dislocated_1 0.0
+ 0.0
+END cascade_1 exit 1 4.2
+BEGIN contingent_1 4.2
+END contingent_1 exit 0 3.5
+BEGIN ordinary_2 7.7
+END regime_1 exit 0 19.0
+BEGIN cascade_2 19.0
+END dislocated_1 exit 0 19.1
+BEGIN dislocated_2 19.1
+END governance_1 exit 0 19.4
+BEGIN governance_2 19.4
+END ordinary_1 exit 0 30.2
+BEGIN regime_2 30.2
+END dislocated_2 exit 0 18.3
+BEGIN contingent_2 37.4
+END cascade_2 exit 0 18.5
+BEGIN ordinary_3 37.5
+END ordinary_2 exit 0 29.8
+BEGIN cascade_3 37.6
+END governance_2 exit 0 18.2
+BEGIN dislocated_3 37.6
+END contingent_2 exit 0 3.6
+BEGIN governance_3 41.0
+END regime_2 exit 0 17.2
+BEGIN regime_3 47.4
+END dislocated_3 exit 0 16.7
+BEGIN contingent_3 54.4
+END cascade_3 exit 0 17.5
+END governance_3 exit 0 17.1
+END contingent_3 exit 0 3.9
+END ordinary_3 exit 0 26.9
+END regime_3 exit 0 17.2
+Traceback (most recent call last):
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_corrected.py", line 48, in <module>
+    else:main(Path(sys.argv[1]),int(sys.argv[2]) if len(sys.argv)>2 else 2)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/23f5fed9e9f2/S4/run_corrected.py", line 42, in main
+    if any(x['exit']!=0 for x in state):raise RuntimeError('Incomplete blocks. Preserve first results and diagnose.')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Incomplete blocks. Preserve first results and diagnose.

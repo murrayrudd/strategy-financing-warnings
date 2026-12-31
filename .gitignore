@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+/S3/results/audit_public.csv.gz
+/new_run/
+/S4/reproduction/

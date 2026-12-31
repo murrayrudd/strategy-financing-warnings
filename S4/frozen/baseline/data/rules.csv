@@ -1,0 +1,13 @@
+source,use,USD_Cash,USD_Reserve,BTC_sale_proceeds,operating_rule
+Q,Preferred dividend,assumed,above_floor,eligible,Declared and due. Eligibility for future distributions is separate.
+Q,Debt interest,assumed,above_floor,eligible,Keep payment and subsequent reserve replenishment separate.
+Q,Note principal,assumed,additional_board_approval,additional_board_approval,USD Cash availability for principal is a modeling assumption.
+Q,Operating payment,assumed,additional_board_approval,additional_board_approval,No inference about the subsidiary operating account.
+Q,Contractual redemption,assumed,additional_board_approval,additional_board_approval,Do not substitute repurchase authority.
+Q,Cash conversion,assumed,additional_board_approval,additional_board_approval,Separate from market repurchases.
+Q,Preferred repurchase,eligible,additional_board_approval,within_program,Use remaining preferred authorization inclusive of spending to date.
+Q,Common repurchase,eligible,additional_board_approval,within_program,Separate common program.
+Q,BTC purchase,eligible,additional_board_approval,excluded,Model no circular sale and repurchase.
+Q,Reserve addition,eligible,internal,limited,Separate gross build authorization from replenishment.
+Q,Restore covered draw,eligible,internal,limited,Require a prior eligible uncovered draw. No reuse.
+1123,Reallocation to USD Cash,internal,additional_board_approval,excluded,November authority already reflected in published balances.

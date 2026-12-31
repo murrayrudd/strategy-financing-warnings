@@ -1,0 +1,8 @@
+CLIP contingent 0 2028-09-07 1.3834505807608366e-07 0.18614616942267767
+contingent 0 paths 500 at risk 32051 events 3132 5377 elapsed 0.5
+contingent_1_secondary sale basic access 2.1115 1.7819
+contingent_1_secondary pay basic access 2.8111 1.8864
+CLIP contingent 0 2028-09-07 1.3834505807608366e-07 0.18614616942267767
+contingent 7 paths 500 at risk 32051 events 3130 5377 elapsed 0.3
+CLIP contingent 0 2028-09-07 1.3834505807608366e-07 0.18614616942267767
+contingent 14 paths 500 at risk 32051 events 3128 5377 elapsed 0.2

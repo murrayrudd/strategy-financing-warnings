@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategy • Funding the first holder put</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.45 system-ui,Arial,sans-serif;margin:0;color:#142837;background:#f4f6f5}
+main{max-width:1000px;margin:auto;padding:28px 32px}header,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header{font-size:12px;font-weight:700;letter-spacing:.07em;border-bottom:2px solid #142837;padding-bottom:14px}
+header span:first-child,.teal{color:#00615c}h1,h2{font-family:Georgia,serif;line-height:1.16}h1{font-size:clamp(28px,4vw,42px);margin:23px 0 8px}
+h2{font-size:23px;margin:0 0 8px}p{margin:8px 0 14px}section{padding:20px 23px;margin:18px 0;border:1px solid #d2dcdd;background:white}
+.small,footer{font-size:13px;color:#475e6b}label{font-size:14px;font-weight:600;display:block}
+select{font:inherit;font-weight:400;border:1px solid #80989b;padding:9px 7px;background:white;width:100%;color:inherit;border-radius:3px;margin-top:5px}
+.grid{display:grid;gap:13px 20px;grid-template-columns:1fr 1fr}.focus{padding:17px 19px;margin:17px 0 10px;background:#e5f2ee;border-left:4px solid #00615c}
+.focus strong{font:700 28px Georgia,serif}.focus p{font-size:14px;margin:4px 0}
+.v{font-weight:600;font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:7px 5px;border-bottom:1px solid #dde5e5;text-align:left}td:last-child,th:last-child{text-align:right}tbody tr:last-child{font-weight:700}td:last-child{white-space:nowrap}a{color:#005a56}footer{margin-bottom:25px}.track{height:16px;background:#e7e9eb;margin:6px 0;display:flex;overflow:hidden}
+#cash{background:#243f55}#move{background:#00786d}#need{background:repeating-linear-gradient(125deg,#e1b66f 0 5px,#f1d59c 5px 10px)}
+@media(max-width:650px){main{padding:16px}.grid{grid-template-columns:1fr}section{padding:15px}body{font-size:15px}} @media print {main{padding:0}section{break-inside:avoid}body{background:white}}
+</style></head>
+<body><main>
+<header><span>FUTURES INSIGHT RESEARCH</span><span>STRATEGY &nbsp; / &nbsp; 2026-12-16 &nbsp; / &nbsp; STEP 1</span></header>
+<h1>Funding the first holder put</h1>
+<p>Holders of the 2028 notes may require Strategy to repay up to $1.01 billion on 2027-09-15. Test which funds could reach the paying agent by 11:00 New York time.</p>
+<section>
+<div class="grid">
+<label>Principal tendered<select id="exercise"><option value="1">100% · $1,010 million</option><option value="0.5">50% · $505 million</option><option value="0">0% · no exercise</option></select></label>
+<label>New board authorization<select id="authority"><option value="none">No new authorization</option><option value="before">Approve and transfer before 11:00</option><option value="after">Approval after the deadline</option></select></label>
+<label>Amount reserved for other loans<select id="loan"><option value="0">No extra amount set aside</option><option value="31100000">$31.1 million · Q4 facility limit</option><option value="39894000">$39.894 million · combined September face</option></select></label>
+<label>Further USD Cash unavailable<select id="held"><option value="0">None</option><option value="33900000">$33.9 million · latest weekly allocation</option></select></label>
+</div>
+<div class="focus" aria-live="polite"><div class="row"><b id="title">Principal outstanding at deadline</b><strong id="gap">—</strong></div><p id="meaning"></p></div>
+<div class="track" aria-hidden="true"><div id="cash"></div><div id="move"></div><div id="need"></div></div>
+<div class="small" id="legend"></div>
+<table><thead><tr><th>Funding calculation</th><th>USD millions</th></tr></thead><tbody>
+<tr><td>Principal sought</td><td id="due"></td></tr>
+<tr><td>Eligible USD Cash before transfer</td><td id="eligible"></td></tr>
+<tr><td>Additional funds initially needed</td><td id="initial"></td></tr>
+<tr><td>Transfer completed in time</td><td id="paid"></td></tr>
+<tr><td>Principal still uncovered</td><td id="left"></td></tr>
+</tbody></table>
+<p class="small" id="balance"></p>
+</section>
+<section><h2>How to interpret the comparison</h2>
+<p>The December 13 balances were $3.68 billion of USD Reserve and $847.4 million of USD Cash. Board permission for a new transfer changes which payments the reserve can support. The November reallocation is already in the opening balances.</p>
+<p>These 54 examples hold share counts, rates and foreign exchange constant. The reserve pays dividends and interest. No Bitcoin is sold, no new capital is raised, and no other cash flows are assumed. The two loan amounts are alternative stress assumptions. Neither represents a confirmed remaining payment. The $33.9 million option illustrates a loss of access to funds of that size.</p>
+<p>The timing test assumes the transfer equals the funding gap up to the available excess. After January, dividends are estimated. Results describe funding under these assumptions and do not estimate default risk.</p>
+</section>
+<footer>Data cutoff 2026-12-16, 16:00 New York time. All values come from the frozen local table. No data are refreshed. &nbsp; <a href="results/funding_cases.csv">Case table</a> · <a href="results/payment_days.csv">Cash calendar</a> · <a href="data/sec.csv">Evidence register</a></footer>
+</main>
+<script>
+const data=__CASES__;
+const el=id=>document.getElementById(id);
+function money(x){return (+x/1e6).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:3})}
+function show(){
+ const r=data.find(a=>+a.exercise===+el('exercise').value && a.authority_at_deadline===el('authority').value && +a.usd_cash_earmarked===+el('loan').value && +a.cash_unavailable===+el('held').value);
+ const sum=+r.put_principal_usd, left=+r.uncovered_principal_usd, transfer=+r.transfer_by_deadline_usd;
+ el('gap').textContent='$'+money(left)+'m';
+ el('meaning').textContent=(!sum?'No principal is tendered.':left?(el('authority').value==='after'?'The authority arrives too late for this payment.':'Remaining reserve funds require separate approval for principal.'):transfer?'The transfer covers the gap without a Bitcoin sale.':'The assumed available cash covers the tender.');
+ for (const [id,col] of Object.entries({due:'put_principal_usd',eligible:'eligible_cash_before_transfer_usd',initial:'unrestricted_gap_before_transfer_usd',paid:'transfer_by_deadline_usd',left:'uncovered_principal_usd'}))el(id).textContent=money(r[col]);
+ for(const [id,x] of Object.entries({cash:sum-transfer-left,move:transfer,need:left}))el(id).style.width=(sum?100*x/sum:0)+'%';
+ el('legend').textContent=sum?'Navy = USD Cash used. Teal = authorized transfer. Stripes = uncovered amount.':'No funding required for the put.';
+ el('balance').textContent='Modeled reserve at the deadline, after any transfer, is $'+money(r.reserve_at_deadline_usd)+' million. The reserve minimum proxy is $'+money(+r.reserve_at_deadline_usd+transfer-(+r.reserve_excess_before_transfer_usd))+' million.';
+}
+document.querySelectorAll('select').forEach(s=>s.addEventListener('change',show));show();
+</script></body></html>

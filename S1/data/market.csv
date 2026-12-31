@@ -1,0 +1,5 @@
+field,value,unit,observation_et,basis,url
+eurusd,1.0704,USD_per_EUR,2026-12-16,ECB daily reference normally published around 16 CET. Scenario conversion only.,https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html
+mstr,53.63,USD,2026-12-16T16:00:00,StockAnalysis unadjusted close. Context only.,https://stockanalysis.com/stocks/mstr/
+strc,89.55,USD,2026-12-16T16:00:00,StockAnalysis unadjusted close. Context only.,https://stockanalysis.com/stocks/strc/
+btc_hour_end,43832.99,USD,2026-12-16T16:00:00,StatMuse BTC hourly 20 UTC bar close. Proxy for 21 UTC boundary. Exclude later bar close. No valuation dependency.,https://www.statmuse.com/money/ask/bitcoin-price-today-at-5pm-est

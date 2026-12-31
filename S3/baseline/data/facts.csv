@@ -1,0 +1,22 @@
+name,value,unit,as_of,source,locator
+sep_btc,847666,BTC,2026-09-30,1005,BTC update end of quarter
+sep_cash,920,USD_m,2026-09-30,Q,Availability of the USD Assets rounded to billions
+sep_reserve,4880,USD_m,2026-09-30,Q,Availability of the USD Assets rounded to billions
+sep_pref_room,657.6,USD_m,2026-09-30,Q,Equity Repurchase Programs
+sep_traded_pref_room,620.9,USD_m,2026-09-30,1005,Repurchases through Sep 30
+sep_unsettled,36.8,USD_m,2026-09-30,Q,Repurchases awaiting settlement
+sep_ytd_strc,13930173,shares,2026-09-30,Q,Equity Repurchase Programs
+oct_strc,7050335,shares,2026-10-25,Q,October 1 to 25 subsequent repurchases
+oct_cost,700.9,USD_m,2026-10-25,Q,October 1 to 25 subsequent repurchases
+oct_ytd_strc,20980508,shares,2026-10-25,1029,Capital framework summary
+oct_ytd_room,956.7,USD_m,2026-10-25,1029,Capital framework summary
+oct_annual,1510,USD_m,2026-10-25,Q,Annual preferred and convertible expense rounded to billions
+sep_other_debt,39.894,USD_m,2026-09-30,Q,Note 6 aggregate due by September 2027
+facility_ceiling,31.1,USD_m,2026-09-30,Q,Note 6 capacity of June 2025 facility due Q4
+other_monthly,0.3,USD_m,2026-09-30,Q,Other debt principal and interest approximately per month
+sep_notes,6713.659,USD_m,2026-09-30,Q,Note 6 convertible notes total face
+jan_strc_pct,12,percent_per_year,2027-01-01,D15,January record dates
+dec_strc_pct,12,percent_per_year,2026-12-01,1116,December record dates
+first_fullweek_draw,142.5,USD_m,2026-10-04,1005,September 28 through October 4
+first_fullweek_cash_strc,154.1,USD_m,2026-10-04,1005,September 28 through October 4
+first_fullweek_cash_btc,13.0,USD_m,2026-10-04,1005,September 28 through October 4

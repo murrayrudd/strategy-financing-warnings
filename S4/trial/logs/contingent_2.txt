@@ -1,0 +1,5 @@
+contingent 0 paths 500 at risk 29871 events 2574 5682 elapsed 0.2
+contingent_2_secondary sale basic access 1.6721 1.3914
+contingent_2_secondary pay basic access 3.19 1.6675
+contingent 7 paths 500 at risk 29871 events 2574 5682 elapsed 0.4
+contingent 14 paths 500 at risk 29871 events 2574 5682 elapsed 0.3

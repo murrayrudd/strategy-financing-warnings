@@ -1,0 +1,67 @@
+--- corrected/panel.py
++++ boundary/panel.py
+@@ -137,6 +137,11 @@
+         # Calendar indicator shared by all policies. No knowledge of the private target.
+         annual=min([u-365-d for u in DAYS if u-365>d]+[366])
+         hold=q.initial_btc-z[r]
++        # Keep the reported balance. Only the divisor in three features needs a finite limit.
++        assert np.all(hold>=0)
++        divisor=np.where(hold>0,hold,1.e-8)
++        for j in np.flatnonzero(hold==0):
++            print('ZERO',q.name,int(p['ids'][j]),int(lag),mark_time(d),int(v['stop'][j]==0 or v['stop'][j]>d),flush=True)
+         issue=flow('common',t,'mstr_shares',1)/1e6
+         buys=flow('repurchase',t,'strc_cost_m')
+         latest=stock('common_net',t,float(initial['mstr_net_m']),M)-stock('common_net',t-7,0,M)
+@@ -148,10 +153,10 @@
+             low30=(count[d]-(count[d-30] if d>=30 else 0)),days_to_put=constant(nextdate-d),
+             due90=constant(int(nextdate-d<=90)),annual_entry=constant(annual),
+             gross_cash=cash+reported,runway=(cash+reported)*12/np.maximum(1,annual_cost),
+-            net28=pace*20,reported_sales28=(z[r]-z[max(t-28,0)])/hold*100,
+-            sales7=(z[r]-z[max(t-7,0)])/hold*100,
++            net28=pace*20,reported_sales28=(z[r]-z[max(t-28,0)])/divisor*100,
++            sales7=(z[r]-z[max(t-7,0)])/divisor*100,
+             stale=constant(d-t),security_lag=constant(d-m),reported_cash=cash,reported_reserve=reported,
+-            floor=annual_cost,gap_coins=budget['service_gap']*1.e6/(pr[d]*.999*hold)*100,
++            floor=annual_cost,gap_coins=budget['service_gap']*1.e6/(pr[d]*.999*divisor)*100,
+             strc_discount=100-p['p'][m],mstr=p['s'][m],net7=latest,
+             shares28=issue,repurchase28=buys,preferred28=(det['settled_pref_net'][r]-det['settled_pref_net'][max(t-28,0)])/M,
+             btc_disclosed=hold,weekend_age=constant(d-pub),
+@@ -172,12 +177,14 @@
+     code=v['code']
+     obs=np.array([max(0,vintage(lag)[d][0]) for d in range(T+1)])
+     den=v['q'].initial_btc-z[obs]
++    # A percentage of empty holdings cannot identify a new gross sale.
++    assert np.all(den>=0)
+     base=den[DATES]
+     target=z[DATES]+.01*base
+     end=DATES+90
+     live=(stop==0)|(stop>DATES[:,None])
+     a=z[end]-z[DATES]
+-    hits=(a>=.01*base)&live
++    hits=(base>0)&(a>=.01*base)&live
+     fail=live&(stop>0)&(stop<=end[:,None])
+     lo=np.broadcast_to(DATES[:,None]+1,a.shape).copy()
+     hi=np.broadcast_to(end[:,None]+1,a.shape).copy()
+@@ -194,19 +201,19 @@
+     nxt=np.minimum.accumulate(np.where(sales>0,np.arange(T+1)[:,None],T+1)[::-1],axis=0)[::-1]
+     for d in range(1,T+1):
+         b=max(d-90,0)
+-        above=(z[d]-z[b]>=.01*den[b])&((stop==0)|(stop>d))
++        above=(den[b]>0)&(z[d]-z[b]>=.01*den[b])&((stop==0)|(stop>d))
+         new=above&(run>=90)
+         ix=np.flatnonzero(new)
+         if len(ix):
+             evt[ix,count[ix]]=d;first[ix,count[ix]]=nxt[b+1,ix];count[ix]+=1
+         run=np.where(above,0,run+1)
+     # Event arrays retain early episodes and truncated observation. -1 denotes no episode.
+-    extras=dict(low05=(a>=.005*base)&live,high2=(a>=.02*base)&live,high5=(a>=.05*base)&live,
++    extras=dict(low05=(base>0)&(a>=.005*base)&live,high2=(base>0)&(a>=.02*base)&live,high5=(base>0)&(a>=.05*base)&live,
+                 fixed=(a>=.01*H)&live,omission=(v['cum']['omitted'][end]>v['cum']['omitted'][DATES])&live)
+     for h in [180,365]:
+         ok=(DATES+h<=T)[:,None]
+         extras['eligible'+str(h)]=live&ok
+-        extras['sale'+str(h)]=live&ok&((z[np.minimum(T,DATES+h)]-z[DATES])>=.01*base)
++        extras['sale'+str(h)]=live&ok&(base>0)&((z[np.minimum(T,DATES+h)]-z[DATES])>=.01*base)
+         extras['pay'+str(h)]=live&ok&(stop>0)&(stop<=DATES[:,None]+h)
+     label=dict(live=live.T,sale=hits.T,pay=fail.T,lead=lead.T.astype('int16'),stop=stop.astype('int16'),
+              code=code.astype('int8'),evt=evt,first=first,observed=a.T.astype('float32'),

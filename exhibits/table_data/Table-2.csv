@@ -1,0 +1,13 @@
+﻿Policy,Management decision
+91-day plan,Plan for full exercise. Issue common shares to cover principal entering the next 91 days.
+75% exercise,Plan for three quarters of face value until final tenders are known.
+Annual plan,Allow 365 days to issue enough common shares to cover all puts within the planning period.
+Gradual plan,"Increase the target progressively over the year, planning for 75% exercise."
+Reserve transfer,Allow a transfer of available reserve excess on the due date to cover a remaining principal shortfall.
+Next-day settlement,Permit a Bitcoin sale for the nearest principal payment on the last banking day. Cash arrives the next banking day.
+Two-day settlement,Make the same sale but allow two banking days for receipt of the proceeds.
+Gradual plan with sales,Use the gradual plan with standing authority to sell Bitcoin for the balance after attempted issuance.
+Wait up to 20 sessions,"Use the annual plan. Allow up to 20 trading sessions to close a gap with shares before selling Bitcoin, or sell earlier if the deadline intervenes."
+Restore the reserve,Sell Bitcoin at the first trading session of the month to replace eligible draws on the reserve.
+Repurchase STRC,Use Bitcoin sales to repurchase up to $100 million of STRC below $100 per share on each of the first five trading Fridays.
+Two issuance channels,Offer STRC at $100 or more before issuing common stock. Allow three sessions for settlement and add the other debt payment in Appendix A.

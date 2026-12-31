@@ -1,0 +1,17 @@
+name,look,gradual,forecast,actual,reveal,board,lead,delay,equity,coin,access,channel,monthly,block,withhold,spend,rate,repurchase,refill,line,holdback,drag,initial_btc,cap_m,wait,ops_buffer,one_time,first_only,avoid_late,pooled,dated_debt
+near,91,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+late,91,False,0.75,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+year,365,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+ramp,365,True,0.75,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+release,91,False,1,-1,1,transfer,5,5,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+last_day,91,False,1,-1,1,btc,5,4,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+late_receipt,91,False,1,-1,1,btc,5,4,1,2,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+paced,365,True,0.75,-1,1,btc,-1,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+wait20,365,False,1,-1,1,btc,-1,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,20,False,False,False,False,False,False
+restore,91,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,True,0,0,0,853500,55,0,False,False,False,False,False,False
+retire,91,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,btc,False,0,0,0,853500,55,0,False,False,False,False,False,False
+dual,91,False,1,-1,1,none,5,0,3,1,normal,dual,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,True
+pooled,91,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,True,False
+restricted_bridge,91,False,1,-1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,True
+no_access,91,False,1,-1,1,none,5,0,1,1,closed,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False
+full,91,False,1,1,1,none,5,0,1,1,normal,common,False,False,0,0,12,none,False,0,0,0,853500,55,0,False,False,False,False,False,False

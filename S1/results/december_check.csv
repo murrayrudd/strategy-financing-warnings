@@ -1,0 +1,2 @@
+start,end,record_first,record_last,aggregate_per_share,earlier_count,later_count,lower_if_monotonic_usd,upper_if_monotonic_usd,disclosed_draw_usd,inside_range
+2026-12-07,2026-12-13,2026-12-04,2026-12-10,0.23,73152198,66777231,15358763.13,16825005.54,15700000.0,True

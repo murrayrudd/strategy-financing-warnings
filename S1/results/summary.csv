@@ -1,0 +1,37 @@
+measure,value,unit,interpretation
+cutoff,2026-12-16T16:00:00,ET,Document acceptance gate
+last_treasury_date,2026-12-13,date,Read together with acceptance time
+mstr_shares,17775453,shares,ATM sales only since October 1
+mstr_net_m,1635.3,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+mstr_btc_m,339.8,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+mstr_buybacks_m,1141.5,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+mstr_cash_m,153.9,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+strc_cost_m,2327.5,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+btc_spend_m,402.1,USD millions,Rounded weekly amounts aggregated from October 1 to December 13
+mstr_unassigned_m,0.1,USD millions,Kept as rounding or unexplained difference
+strc_trade_basis,66777231,shares,Estimated shares after reported trades
+bridge_share_difference,370317,shares,Difference between October subsequent-event count and weekly trades
+bridge_dollar_difference,36.8,USD millions,Equals September payable to reported precision
+transfer_low,999.75,USD millions,Conditional joint rounding interval. No other pool flows.
+transfer_high,1000,USD millions,Upper end includes authority cap.
+reported_reserve,3680000000,USD,December 13 designation
+reported_cash,847400000.0,USD,December 13 designation
+btc,853500,BTC,Reported approximate holdings
+one_percent,8535,BTC,Pilot scale for potential new sales
+annual_floor_proxy,1299682340.25,USD,Five preferred series plus six convertibles. Other interest separate.
+preferred_annual,1265087824.00,USD,Current rates and FX held fixed
+cutoff_bridge,20352129.27,USD,Scheduled after Dec 13 through Dec 16. Payment status unconfirmed.
+payment_2026-12-16,2671089.24,USD,Declared and scheduled at proxy shares
+reserve_2026-12-16,3659647870.73,USD,No new flows outside included payments
+payment_2026-12-31,117943579.93,USD,Declared and scheduled at proxy shares
+reserve_2026-12-31,3512990081.47,USD,No new flows outside included payments
+payment_2027-01-04,12339169.78,USD,Declared and scheduled at proxy shares
+reserve_2027-01-04,3500650911.69,USD,No new flows outside included payments
+payment_2027-01-19,12714919.10,USD,Declared and scheduled at proxy shares
+reserve_2027-01-19,3452331830.43,USD,No new flows outside included payments
+payment_2027-02-01,9893909.09,USD,Declared and scheduled at proxy shares
+reserve_2027-02-01,3411808006.89,USD,No new flows outside included payments
+declared_after_cutoff_usd,247839863.84,USD,Through 2027-02-01 inclusive
+principal_only_gap,162600000.00,USD,Full exercise and no new cash or authority
+gap_if_facility,193700000.00,USD,Separate facility sensitivity only
+principal_coverage_pct,83.9010,percent,December USD Cash only divided by first put face value

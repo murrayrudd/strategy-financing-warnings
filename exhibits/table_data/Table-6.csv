@@ -1,0 +1,12 @@
+﻿Measure,"Payment, pooled","Payment, dated","Sale, pooled","Sale, dated"
+Distinct events,"20,067","20,067","16,887","16,887"
+Reviews opened,"39,650","45,611","37,446","42,654"
+Timely warnings,"13,005","17,779","9,525","12,038"
+Events missed,"7,062","2,288","7,362","4,849"
+Late reviews,35,169,224,370
+False alarms,"26,610","27,663","27,697","30,246"
+Renewals,"3,653","2,927","8,252","9,638"
+Events warned (%),64.8,88.6,56.4,71.3
+Timely reviews (%),32.8,39.0,25.4,28.2
+Reviews per case,1.101,1.267,1.040,1.185
+Mean loss per case,1.845,1.225,1.930,1.672

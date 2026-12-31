@@ -1,0 +1,18 @@
+--- frozen/engine.py
++++ corrected/engine.py
+@@ -231,6 +231,15 @@
+         need=minimum(need,cap)*alive
+         gross=rate100(need/net_factor)
+         coins=gross/(100*px)
++        # Step 4 numerical correction. Enforce both physical limits at delivery.
++        limit=np.minimum(100000.,pos(q.initial_btc-sold))
++        clip=coins>limit
++        if clip.any():
++            for j in np.flatnonzero(clip):
++                print('CLIP',q.name,int(tape['ids'][j]),mark_time(d),
++                      float(coins[j]-limit[j]),float((coins[j]-limit[j])*px[j]*100),flush=True)
++            coins=np.minimum(coins,limit)
++            assert np.array_equal(rate100(coins[clip]*100*px[clip]),gross[clip])
+         sold+=coins
+         flows['sale'][d]+=coins
+         if label!='principal':flows[label+'_sale'][d]+=coins

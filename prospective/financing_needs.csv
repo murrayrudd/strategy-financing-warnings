@@ -1,0 +1,4 @@
+﻿assessment_id,series,due_date,cutoff_et,tender_fraction,principal_usd,estimated_cash_after_service_usd,gap_usd,sessions_if_same_day_receipt_usable,required_usd_per_session,sessions_if_prior_day_receipt_required,required_usd_per_session_prior_day,assumptions,disclosure_ids
+W01,2028,2027-09-15,11:00,0,0,847400000.0,0,185,0.0,184,0.0,Principal only. USD Cash assumed available. Reserve covers service. No intervening flows.,Q | I | 1214
+W01,2028,2027-09-15,11:00,0.5,505000000.0,847400000.0,0,185,0.0,184,0.0,Principal only. USD Cash assumed available. Reserve covers service. No intervening flows.,Q | I | 1214
+W01,2028,2027-09-15,11:00,1,1010000000,847400000.0,162600000.0,185,878918.92,184,883695.65,Principal only. USD Cash assumed available. Reserve covers service. No intervening flows.,Q | I | 1214

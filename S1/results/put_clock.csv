@@ -1,0 +1,4 @@
+event,date_et,clock_et,basis,source
+Company notice latest date and holder notice window opens,2027-08-17,opening for holders,20 NY Fed business days before put,I section 15.01
+Last tender and withdrawal deadline,2027-09-13,17:00,2 NY Fed business days before put,I sections 1.01 and 15.01 to 15.03
+Paying agent must have funds,2027-09-15,11:00,By cutoff on put day,I section 15.04

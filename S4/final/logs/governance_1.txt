@@ -1,0 +1,59 @@
+near 0 paths 500 at risk 36515 events 0 5757 elapsed 0.8
+late 0 paths 500 at risk 28434 events 0 6278 elapsed 1.1
+year 0 paths 500 at risk 44203 events 0 1589 elapsed 1.4
+ramp 0 paths 500 at risk 41044 events 0 4465 elapsed 1.7
+release 0 paths 500 at risk 36515 events 0 5757 elapsed 2.0
+last_day 0 paths 500 at risk 36515 events 0 5757 elapsed 2.4
+late_receipt 0 paths 500 at risk 36515 events 0 5757 elapsed 2.8
+CLIP paced 297 2028-05-31 3.220338840037584e-08 0.010094976669583363
+paced 0 paths 500 at risk 46000 events 15712 2712 elapsed 3.0
+CLIP wait20 325 2027-03-31 1.414446160197258e-08 0.024501914602409844
+CLIP wait20 177 2027-07-01 1.2718373909592628e-07 0.17139831865618207
+CLIP wait20 253 2027-07-01 2.5982444640249014e-07 0.32363903367828556
+CLIP wait20 362 2027-07-01 5.136826075613499e-09 0.007021137007660367
+CLIP wait20 253 2027-10-14 1.5963451005518436e-07 0.20054722032842548
+CLIP wait20 403 2028-06-15 6.866903277114034e-07 0.342203703029575
+wait20 0 paths 500 at risk 46000 events 19213 0 elapsed 3.3
+restore 0 paths 500 at risk 38046 events 22231 4346 elapsed 3.5
+retire 0 paths 500 at risk 36676 events 1598 5662 elapsed 3.9
+dual 0 paths 500 at risk 36797 events 0 5636 elapsed 4.2
+governance_1_secondary sale basic access 1.7368 1.5258
+governance_1_secondary pay basic access 1.8785 1.9125
+near 7 paths 500 at risk 36515 events 0 5757 elapsed 0.3
+late 7 paths 500 at risk 28434 events 0 6278 elapsed 0.6
+year 7 paths 500 at risk 44203 events 0 1589 elapsed 0.8
+ramp 7 paths 500 at risk 41044 events 0 4465 elapsed 1.1
+release 7 paths 500 at risk 36515 events 0 5757 elapsed 1.3
+last_day 7 paths 500 at risk 36515 events 0 5757 elapsed 1.5
+late_receipt 7 paths 500 at risk 36515 events 0 5757 elapsed 1.7
+CLIP paced 297 2028-05-31 3.220338840037584e-08 0.010094976669583363
+paced 7 paths 500 at risk 46000 events 15706 2712 elapsed 2.0
+CLIP wait20 325 2027-03-31 1.414446160197258e-08 0.024501914602409844
+CLIP wait20 177 2027-07-01 1.2718373909592628e-07 0.17139831865618207
+CLIP wait20 253 2027-07-01 2.5982444640249014e-07 0.32363903367828556
+CLIP wait20 362 2027-07-01 5.136826075613499e-09 0.007021137007660367
+CLIP wait20 253 2027-10-14 1.5963451005518436e-07 0.20054722032842548
+CLIP wait20 403 2028-06-15 6.866903277114034e-07 0.342203703029575
+wait20 7 paths 500 at risk 46000 events 19211 0 elapsed 2.3
+restore 7 paths 500 at risk 38046 events 22207 4346 elapsed 2.5
+retire 7 paths 500 at risk 36676 events 1596 5662 elapsed 2.7
+dual 7 paths 500 at risk 36797 events 0 5636 elapsed 3.0
+near 14 paths 500 at risk 36515 events 0 5757 elapsed 0.2
+late 14 paths 500 at risk 28434 events 0 6278 elapsed 0.5
+year 14 paths 500 at risk 44203 events 0 1589 elapsed 0.7
+ramp 14 paths 500 at risk 41044 events 0 4465 elapsed 0.9
+release 14 paths 500 at risk 36515 events 0 5757 elapsed 1.1
+last_day 14 paths 500 at risk 36515 events 0 5757 elapsed 1.3
+late_receipt 14 paths 500 at risk 36515 events 0 5757 elapsed 1.5
+CLIP paced 297 2028-05-31 3.220338840037584e-08 0.010094976669583363
+paced 14 paths 500 at risk 46000 events 15700 2712 elapsed 1.9
+CLIP wait20 325 2027-03-31 1.414446160197258e-08 0.024501914602409844
+CLIP wait20 177 2027-07-01 1.2718373909592628e-07 0.17139831865618207
+CLIP wait20 253 2027-07-01 2.5982444640249014e-07 0.32363903367828556
+CLIP wait20 362 2027-07-01 5.136826075613499e-09 0.007021137007660367
+CLIP wait20 253 2027-10-14 1.5963451005518436e-07 0.20054722032842548
+CLIP wait20 403 2028-06-15 6.866903277114034e-07 0.342203703029575
+wait20 14 paths 500 at risk 46000 events 19207 0 elapsed 2.2
+restore 14 paths 500 at risk 38046 events 22186 4346 elapsed 2.5
+retire 14 paths 500 at risk 36676 events 1594 5662 elapsed 2.7
+dual 14 paths 500 at risk 36797 events 0 5636 elapsed 3.0
