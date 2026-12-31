@@ -8,11 +8,17 @@ This repository contains the corporate record, simulation code, fitted warning r
 
 ## Main findings
 
-In the baseline simulations, an analyst pooling cash balances identified 64.8% of payment shortfalls 7–90 days in advance. Distinguishing the permitted uses of cash and projecting the pace of financing needed to settle by each deadline raised coverage to 88.6%. The two rules usually gave notice on the same day when both succeeded. Only 39.0% of reviews under the dated cash rule gave timely notice of a shortfall. In a subsequent exploratory test, pooled cash with comparable projections incurred less loss at the same expected number of payment reviews.
+In the baseline simulations, an analyst pooling cash balances identified 64.8% of payment shortfalls 7–90 days in advance. Distinguishing the permitted uses of cash and projecting the pace of financing needed to settle by each deadline raised coverage to 88.6%. The two rules usually gave notice on the same day when both succeeded. Only 39.0% of reviews under the dated cash rule gave timely notice of a shortfall. In both the exploratory comparison and the independent follow-up, pooled cash with comparable projections incurred less loss than dated cash at the same expected number of payment reviews.
 
 The dated cash rule gave timely notice in 71.3% of episodes in which gross sales reached 1% of reported Bitcoin holdings within 90 days. A timely review preceded the first contributing sale in 23.0% of all episodes. Much of that advance notice depended on how long management tried to place common shares before selling Bitcoin.
 
-The independent tests cover 10,500 simulated markets. The baseline uses 12 policies in each of 3,000 markets, yielding 36,000 cases. The supplementary comparisons reuse these markets. Frequencies describe the simulated cases. They provide no estimate of Strategy’s real-world probability of default or of selling Bitcoin.
+The original independent tests cover 10,500 simulated markets. The baseline uses 12 policies in each of 3,000 markets, yielding 36,000 cases. The supplementary comparisons reuse these markets. Frequencies describe the simulated cases. They provide no estimate of Strategy’s real-world probability of default or of selling Bitcoin.
+
+## Follow-up in the fifth draft
+
+The [vulnerability and regret analysis](validation/README.md) tests the same warning rules in 10,500 additional markets. How much principal noteholders present for repayment determines whether earlier investigation pays off. At half exercise, all 10,443 dated cash reviews in the 90 days before the September 2027 put prove false alarms. At full exercise, those same reviews anticipate 6,823 of 7,295 shortfalls at the put. At equal expected workloads, pooled cash costs less when noteholders present half the principal or none. Dated cash costs less at full exercise. For sales, omitting the annual financing policy that permits up to 20 trading sessions for share issuance reverses the ranking.
+
+The [follow-up protocol](validation/PROTOCOL.md) preceded the new draws. [All ten comparisons](validation/results/tests.csv) include the one that failed its stated tolerance. The [regret calculations](validation/results/regret.csv) give the additional cost of choosing each rule relative to the best available alternative in the same market.
 
 ## Reading the evidence
 
@@ -23,17 +29,18 @@ The independent tests cover 10,500 simulated markets. The baseline uses 12 polic
 | What survived independent testing? | [Results guide](S4/README.md), [performance](S4/summary/performance.csv), [paired decisions](S4/summary/decision_grid.csv), and [corrected model](S4/boundary) |
 | How much notice did investors receive? | [Matched review dates](analysis/results/lead_comparison.csv), [first put](analysis/results/payment_costs.csv), [alternative budgets](analysis/results/budgets.csv), and [time allowed for issuance](analysis/results/waiting.csv) |
 | Where are the exhibits? | [Figures 1–8](exhibits/images) and [Tables 1–10, A1–A2, B1–B2, and C1–C2](exhibits/table_data), including notes and captions |
+| What changed after the first independent tests? | [Follow-up guide](validation/README.md), [Figure 9](validation/exhibits/figure-9.png), [Table D1](validation/exhibits/table-D1.csv), and [vulnerability tests](validation/results/vulnerability.csv) |
 | How could the warnings be assessed prospectively? | [Assessment template](prospective/README.md). Only the opening information set has been reconstructed. |
 
-The folder names S1, S3, and S4 retain the original numbering of the research stages. The intermediate checks are preserved in the development baseline. The final independent runs include two [documented computational corrections](S4/defect_log.md). Earlier attempts, their logs, and the original protocol are retained for audit. Use the results in [S4/summary](S4/summary) for the independent tests. Section 4.8 and Appendix C describe later exploratory comparisons.
+The folder names S1, S3, and S4 retain the original numbering of the research stages. The intermediate checks are preserved in the development baseline. The final independent runs include two [documented computational corrections](S4/defect_log.md). Earlier attempts, their logs, and the original protocol are retained for audit. Use the results in [S4/summary](S4/summary) for the independent tests. Section 4.8 and Appendix C describe later exploratory comparisons. Section 4.9 and Appendix D report the independent follow-up.
 
 ## Methods and implementation
 
 The study applies robust decision making across matched simulated markets. The [daily engine](S4/boundary/engine.py) records what management does. The [reporting model](S4/boundary/panel.py) establishes the information available to the analyst. An alert does not change management’s behavior.
 
-The primary warning rules use logistic regression in scikit-learn. The separate scenario discovery exercise uses a [study-specific Python and NumPy implementation of PRIM](S4/boundary/models.py). The [earlier Strategy study](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/main/model/rdm_analyze.py) used EMA Workbench. The original simulations, fitting, and scenario discovery run without that package.
+The primary warning rules use logistic regression in scikit-learn. The separate scenario discovery exercise uses a [study-specific Python and NumPy implementation of PRIM](S4/boundary/models.py). The [earlier Strategy study](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/main/model/rdm_analyze.py) used EMA Workbench. The simulations, fitting, custom scenario discovery, vulnerability tests and regret calculations run without that package.
 
-A separate [exploratory analysis of warning rule failures](sensitivity/README.md) compares the custom search with EMA Workbench 3.0.0. It also asks when the dated cash rule incurred more loss than pooled cash. This analysis followed inspection of the results and leaves the prespecified tests unchanged.
+A separate [exploratory analysis of warning rule failures](sensitivity/README.md) compares the custom search with EMA Workbench 3.0.0. It also asks when the dated cash rule incurred more loss than pooled cash. This comparison followed inspection of the original results. The new tests use two fixed groups from that exercise for a secondary breakdown only. Neither group determines the warning rules or the primary tests.
 
 ## Verification
 
@@ -48,6 +55,7 @@ python -m pip install -r requirements.txt
 (cd S4/boundary && python -B -m unittest -q test_step3)
 python -B exhibits/check.py
 python -B analysis/verify.py
+python -B validation/audit.py
 ```
 
 ## Replication
@@ -83,6 +91,8 @@ python -B exhibits/tables.py
 python -B exhibits/figures.py
 python -B exhibits/check.py
 ```
+
+See the [follow-up instructions](validation/README.md#reproduce-the-analysis) to verify the original-market replay, regenerate the 42 additional simulation blocks and reproduce Figure 9 and Table D1.
 
 ## Interpreting the files
 
