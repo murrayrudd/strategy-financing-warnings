@@ -1,0 +1,14 @@
+{
+  "parent_commit":"0ada5de39499bb49e07842fb3ac358f56dfc9331",
+  "base_seed":147092000,
+  "aux_seed":157092000,
+  "bootstrap_seed":167092000,
+  "families":["ordinary","cascade","dislocated","governance","regime","contingent"],
+  "replications":3,
+  "ordinary_size":1000,
+  "challenge_size":500,
+  "exercise_percent":[0,50,75,80,85,90,95,100],
+  "reporting_delays":[0,7,14],
+  "miss_costs":[2,5,10],
+  "draws":2000
+}
