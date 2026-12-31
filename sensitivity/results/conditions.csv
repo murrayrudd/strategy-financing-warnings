@@ -1,0 +1,9 @@
+endpoint,field,lower,upper
+pay,trend,-0.3798773645,
+pay,cut,,0.656339089
+pay,cutp,,0.6214882660000001
+pay,tender1,,0.75
+sale,vol,0.336626492,
+sale,sp,,570.0
+sale,cutp,0.30367319400000004,
+sale,decline,31.5,94.5

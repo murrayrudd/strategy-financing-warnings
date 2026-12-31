@@ -31,11 +31,13 @@ The folder names S1, S3, and S4 retain the original numbering of the research st
 
 The study applies robust decision making across matched simulated markets. The [daily engine](S4/boundary/engine.py) records what management does. The [reporting model](S4/boundary/panel.py) establishes the information available to the analyst. An alert does not change management’s behavior.
 
-The primary warning rules use logistic regression in scikit-learn. The separate scenario discovery exercise uses a [study-specific Python and NumPy implementation of PRIM](S4/boundary/models.py). The [earlier Strategy study](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/main/model/rdm_analyze.py) used EMA Workbench. The present simulations, fitting, and scenario discovery run without that package.
+The primary warning rules use logistic regression in scikit-learn. The separate scenario discovery exercise uses a [study-specific Python and NumPy implementation of PRIM](S4/boundary/models.py). The [earlier Strategy study](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/main/model/rdm_analyze.py) used EMA Workbench. The original simulations, fitting, and scenario discovery run without that package.
+
+A separate [exploratory analysis of warning rule failures](sensitivity/README.md) compares the custom search with EMA Workbench 3.0.0. It also asks when the dated cash rule incurred more loss than pooled cash. This analysis followed inspection of the results and leaves the prespecified tests unchanged.
 
 ## Verification
 
-Use Python 3.12. The reference environment used CPython 3.12.16 on Linux. Run the commands from the repository root, with assertions enabled. The first command uses only the standard library. It verifies the supplementary files, reassembles the large development audit from 15 parts in [archive](archive), and checks the three original manifests. The restored file is ignored by Git. After installing the listed dependencies, all calculations use local inputs.
+Use Python 3.12. The reference environment used CPython 3.12.16 on Linux. Run the commands from the repository root, with assertions enabled. The first command uses only the standard library. It verifies the supplementary files, reassembles the large development audit from 15 parts in [archive](archive), and checks the three original manifests. The restored file is ignored by Git. After installing the listed dependencies, the original calculations use local inputs. Only the optional sensitivity analysis requires EMA Workbench.
 
 ```sh
 python -B verify.py
