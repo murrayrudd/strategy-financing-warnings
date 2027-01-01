@@ -1,10 +1,14 @@
 # Early warnings of financing pressure at Strategy
 
-**Murray A. Rudd** · Futures Insight Research Ltd. · Working paper · December 31, 2026
+**[Download the working paper (PDF, 38 pages)](https://raw.githubusercontent.com/murrayrudd/strategy-financing-warnings/main/manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)** · [Read on GitHub](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)
+
+**Murray A. Rudd** · Futures Insight Research Ltd. · January 1, 2027
+
+Submitted to SSRN on January 1, 2027. DOI pending.
 
 How early could an outside analyst identify a payment that Strategy might have difficulty meeting? Would the analyst have time to act before Strategy began selling Bitcoin to raise the money?
 
-This repository contains the corporate record, simulation code, fitted warning rules, independent tests, and exhibits for the paper. The information cutoff is **December 16, 2026 at 4 p.m. New York time**. The reports preserved in the development folders document earlier stages of the research. The December 31 manuscript is still under review by the author.
+This repository contains the corporate record, simulation code, fitted warning rules, independent tests, and exhibits for the paper. The information cutoff is **December 16, 2026 at 4 p.m. New York time**. The reports preserved in the development folders document earlier stages of the research.
 
 ## Main findings
 
@@ -14,7 +18,7 @@ The dated cash rule gave timely notice in 71.3% of episodes in which gross sales
 
 The original independent tests cover 10,500 simulated markets. The baseline uses 12 policies in each of 3,000 markets, yielding 36,000 cases. The supplementary comparisons reuse these markets. Frequencies describe the simulated cases. They provide no estimate of Strategy’s real-world probability of default or of selling Bitcoin.
 
-## Follow-up in the fifth draft
+## Vulnerability and regret
 
 The [vulnerability and regret analysis](validation/README.md) tests the same warning rules in 10,500 additional markets. How much principal noteholders present for repayment determines whether earlier investigation pays off. At half exercise, all 10,443 dated cash reviews in the 90 days before the September 2027 put prove false alarms. At full exercise, those same reviews anticipate 6,823 of 7,295 shortfalls at the put. At equal expected workloads, pooled cash costs less when noteholders present half the principal or none. Dated cash costs less at full exercise. For sales, omitting the annual financing policy that permits up to 20 trading sessions for share issuance reverses the ranking.
 
@@ -102,6 +106,6 @@ See the [follow-up instructions](validation/README.md#reproduce-the-analysis) to
 
 ## Citation and sources
 
-Rudd MA. 2026. *Early warnings of financing pressure at Strategy*. Working paper, Futures Insight Research Ltd. [Replication materials](https://github.com/murrayrudd/strategy-financing-warnings). For replication, identify the commit used.
+Rudd MA. 2027. *[Early warnings of financing pressure at Strategy](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)*. Working paper, Futures Insight Research Ltd., January 1. [Replication materials](https://github.com/murrayrudd/strategy-financing-warnings). For replication, identify the commit used.
 
 The [corporate register](S1/data/sec.csv) and [market data register](S1/data/market.csv) identify the primary sources. Earlier software and data retain their [original terms](S3/prior/combined_LICENSE_SCOPE.md) and [third-party notices](S3/prior/october_THIRD_PARTY_NOTICES.md). The historical Coin Metrics Community Data extract used for continuity checks is subject to [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
