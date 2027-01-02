@@ -1,28 +1,39 @@
 # Early warnings of financing pressure at Strategy
 
-**[Download the working paper (PDF, 38 pages)](https://raw.githubusercontent.com/murrayrudd/strategy-financing-warnings/main/manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)** · [Read on GitHub](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)
+**[Download the working paper (version 2, PDF, 45 pages)](https://raw.githubusercontent.com/murrayrudd/strategy-financing-warnings/main/manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)** · [Read on GitHub](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf) · [Version 2 replication guide](revision/README.md)
 
 **Murray A. Rudd** · Futures Insight Research Ltd. · January 1, 2027
 
-Submitted to SSRN on January 1, 2027. DOI pending.
+Version 2 submitted to SSRN on January 1, 2027. DOI pending.
 
-How early could an outside analyst identify a payment that Strategy might have difficulty meeting? Would the analyst have time to act before Strategy began selling Bitcoin to raise the money?
+Strategy could pay its creditors in full and leave common shareholders with less Bitcoin per share. How early could an investor recognize a financing gap? Would the same warning reveal how management would close it?
 
-This repository contains the corporate record, simulation code, fitted warning rules, independent tests, and exhibits for the paper. The information cutoff is **December 16, 2026 at 4 p.m. New York time**. The reports preserved in the development folders document earlier stages of the research.
+## What the same warning means for two investors
 
-## Main findings
+In [Table 11](revision/tables/Table-11.csv), a 91-day plan to issue common shares left Strategy short of the $1.01 billion due on September 15, 2027, in 390 of 3,000 simulated markets. An analyst opened 796 reviews and identified 350 of the 390 gaps at least a week in advance. The analyst saw the same financing history under three policies through the last assessment that allowed a week’s notice.
 
-In the baseline simulations, an analyst pooling cash balances identified 64.8% of payment shortfalls 7–90 days in advance. Distinguishing the permitted uses of cash and projecting the pace of financing needed to settle by each deadline raised coverage to 88.6%. The two rules usually gave notice on the same day when both succeeded. Only 39.0% of reviews under the dated cash rule gave timely notice of a shortfall. In both the exploratory comparison and the independent follow-up, pooled cash with comparable projections incurred less loss than dated cash at the same expected number of payment reviews.
+| Response to the gap | Full payments in the 390 markets | What changed at the median |
+| --- | ---: | --- |
+| Rely on planned issuance alone | 0 | $162.6 million of principal remained unpaid. |
+| Authorize a reserve transfer | 390 | Strategy drew $162.6 million from cash set aside for interest and preferred dividends. |
+| Authorize a Bitcoin sale | 390 | Strategy sold 4,682 BTC and left the reserve intact. |
 
-The dated cash rule gave timely notice in 71.3% of episodes in which gross sales reached 1% of reported Bitcoin holdings within 90 days. A timely review preceded the first contributing sale in 23.0% of all episodes. Much of that advance notice depended on how long management tried to place common shares before selling Bitcoin.
+A creditor could investigate whether the board could authorize another source of cash in time. A common shareholder would also want to know how much Bitcoin each share would represent after payment. Even if management avoided a sale, issuing more shares could reduce that exposure. The [paired comparisons](revision/results/paired_exposure.csv) measure gross Bitcoin per share. Shareholders also have an interest in the cash retained and the reduction in financing risk.
 
-The original independent tests cover 10,500 simulated markets. The baseline uses 12 policies in each of 3,000 markets, yielding 36,000 cases. The supplementary comparisons reuse these markets. Frequencies describe the simulated cases. They provide no estimate of Strategy’s real-world probability of default or of selling Bitcoin.
+## What the analyst could anticipate
+
+- **Payment shortfalls.** In the first round, separating cash by permitted use and projecting financing needs by deadline raised the share of shortfalls identified 7–90 days in advance from 64.8% to 88.6%. Only 39.0% of reviews under the second rule gave timely notice. [Table 12](revision/tables/Table-12.csv) separates the contributions of balances and projections in the third round. [Table E2](revision/tables/Table-E2.csv) shows how the results change when analysts have less time.
+- **The first Bitcoin sale.** A rule fitted to the first trade anticipated 2,941 of 16,620 first sales (17.7%). One policy that allowed 20 trading sessions to place shares before selling accounted for 2,719 of those warnings. [Table 13](revision/tables/Table-13.csv) distinguishes the first trade of any size from the date cumulative sales reached 1% of holdings within 90 days.
+
+The study uses three independent sets of 10,500 simulated markets. Each includes 3,000 ordinary markets and five groups of 1,500 markets that test more difficult conditions. Applying 12 policies to the ordinary markets gives 36,000 cases per round. The frequencies describe these simulations. They do not estimate Strategy’s probability of default or a Bitcoin sale.
+
+The planned tests use information available by **December 16, 2026, at 4 p.m. New York time**. The [disclosure record](revision/record/README.md) separately traces two subsequent weekly filings through January 1, 2027. The reported increase in USD Cash would cover the first claim in full if the funds had settled and remained available. [Table E3](revision/tables/Table-E3.csv) examines how the source of additional cash could affect later payments.
 
 ## Vulnerability and regret
 
-The [vulnerability and regret analysis](validation/README.md) tests the same warning rules in 10,500 additional markets. How much principal noteholders present for repayment determines whether earlier investigation pays off. At half exercise, all 10,443 dated cash reviews in the 90 days before the September 2027 put prove false alarms. At full exercise, those same reviews anticipate 6,823 of 7,295 shortfalls at the put. At equal expected workloads, pooled cash costs less when noteholders present half the principal or none. Dated cash costs less at full exercise. For sales, omitting the annual financing policy that permits up to 20 trading sessions for share issuance reverses the ranking.
+The [second round](validation/README.md) tests how the choice of warning rule depends on financing policy and market conditions. How much principal noteholders present for repayment determines whether earlier investigation pays off. At half exercise, all 10,443 dated cash reviews in the 90 days before the September 2027 put prove false alarms. At full exercise, those same reviews anticipate 6,823 of 7,295 shortfalls at the put. At equal expected workloads, pooled cash costs less when noteholders present half the principal or none. Dated cash costs less at full exercise. For sales, omitting the annual financing policy that permits up to 20 trading sessions for share issuance reverses the ranking.
 
-The [follow-up protocol](validation/PROTOCOL.md) preceded the new draws. [All ten comparisons](validation/results/tests.csv) include the one that failed its stated tolerance. The [regret calculations](validation/results/regret.csv) give the additional cost of choosing each rule relative to the best available alternative in the same market.
+The [follow-up protocol](validation/PROTOCOL.md) preceded the second round of draws. [All ten comparisons](validation/results/tests.csv) include the one that failed its stated tolerance. The [regret calculations](validation/results/regret.csv) give the additional cost of choosing each rule relative to the best available alternative in the same market.
 
 ## Reading the evidence
 
@@ -34,9 +45,10 @@ The [follow-up protocol](validation/PROTOCOL.md) preceded the new draws. [All te
 | How much notice did investors receive? | [Matched review dates](analysis/results/lead_comparison.csv), [first put](analysis/results/payment_costs.csv), [alternative budgets](analysis/results/budgets.csv), and [time allowed for issuance](analysis/results/waiting.csv) |
 | Where are the exhibits? | [Figures 1–8](exhibits/images) and [Tables 1–10, A1–A2, B1–B2, and C1–C2](exhibits/table_data), including notes and captions |
 | What changed after the first independent tests? | [Follow-up guide](validation/README.md), [Figure 9](validation/exhibits/figure-9.png), [Table D1](validation/exhibits/table-D1.csv), and [vulnerability tests](validation/results/vulnerability.csv) |
-| How could the warnings be assessed prospectively? | [Assessment template](prospective/README.md). Only the opening information set has been reconstructed. |
+| What does version 2 add? | [Third-round design](revision/PROTOCOL.md), [fitted rules](revision/results/fixed.json), [simulation results](revision/results), [Tables 11–13 and E1–E3](revision/tables), and [Figure 10](revision/figures/Figure-10.png) |
+| What changed after December 16? | [Original assessment template](prospective/README.md), [filing sources](revision/record/sources.csv), [transactions](revision/record/transactions.csv), and [estimated satoshis per common share](revision/record/bridge.csv). The September 2027 payment outcome remains open. |
 
-The folder names S1, S3, and S4 retain the original numbering of the research stages. The intermediate checks are preserved in the development baseline. The final independent runs include two [documented computational corrections](S4/defect_log.md). Earlier attempts, their logs, and the original protocol are retained for audit. Use the results in [S4/summary](S4/summary) for the independent tests. Section 4.8 and Appendix C describe later exploratory comparisons. Section 4.9 and Appendix D report the independent follow-up.
+The folder names S1, S3, and S4 retain the original numbering of the research stages. The intermediate checks are preserved in the development baseline. The final independent runs include two [documented computational corrections](S4/defect_log.md). Earlier attempts, their logs, and the original protocol are retained for audit. Use the results in [S4/summary](S4/summary) for the independent tests. Section 4.8 and Appendix C describe later exploratory comparisons. Section 4.9 and Appendix D report the independent follow-up. Sections 4.10–4.12 and Appendix E cover the third round. The [version 2 guide](revision/README.md) distinguishes the planned comparisons from those made after inspecting the results.
 
 ## Methods and implementation
 
@@ -44,7 +56,7 @@ The study applies robust decision making across matched simulated markets. The [
 
 The primary warning rules use logistic regression in scikit-learn. The separate scenario discovery exercise uses a [study-specific Python and NumPy implementation of PRIM](S4/boundary/models.py). The [earlier Strategy study](https://github.com/murrayrudd/strategy-financing-rdm-v2/blob/main/model/rdm_analyze.py) used EMA Workbench. The simulations, fitting, custom scenario discovery, vulnerability tests and regret calculations run without that package.
 
-A separate [exploratory analysis of warning rule failures](sensitivity/README.md) compares the custom search with EMA Workbench 3.0.0. It also asks when the dated cash rule incurred more loss than pooled cash. This comparison followed inspection of the original results. The new tests use two fixed groups from that exercise for a secondary breakdown only. Neither group determines the warning rules or the primary tests.
+A separate [exploratory analysis of warning rule failures](sensitivity/README.md) compares the custom search with EMA Workbench 3.0.0. It also asks when the dated cash rule incurred more loss than pooled cash. This comparison followed inspection of the original results. The second round uses two fixed groups from that exercise for a secondary breakdown only. Neither group determines the warning rules or the primary tests.
 
 ## Verification
 
@@ -60,9 +72,19 @@ python -m pip install -r requirements.txt
 python -B exhibits/check.py
 python -B analysis/verify.py
 python -B validation/audit.py
+python -B revision/check.py
 ```
 
+The [root checksums](SHA256SUMS) cover the paper and supplementary files. The last command also checks the [version 2 manifest](revision/FILES.sha256), including the inputs shared with the earlier rounds.
+
 ## Replication
+
+To reproduce the six new tables and Figure 10 from the stored results, use fresh output directories. The [full version 2 instructions](revision/README.md#reproduction) also cover refitting the rules, simulating the third round, rebuilding the disclosure record, and checking the numerical results.
+
+```sh
+python -B revision/tables.py revision/results ../check-tables
+python -B revision/figures.py revision/results ../check-figures
+```
 
 To regenerate the development results, run `(cd S3 && python -B rerun.py)`. The script fits the candidate rules in temporary storage and checks 62 output files and three supplementary summaries. Allow several GB of temporary space and memory.
 
@@ -88,7 +110,7 @@ python -B analysis/paired.py new_run
 python -B analysis/verify.py new_run
 ```
 
-The following commands regenerate the exhibits in place from the archived results. Use a separate working copy for this step. Image metadata, fonts, and rendering libraries can change the checksums.
+The following commands regenerate the original exhibits in place from the archived results. Use a separate working copy for this step. Image metadata, fonts, and rendering libraries can change the checksums.
 
 ```sh
 python -B exhibits/tables.py
@@ -106,6 +128,6 @@ See the [follow-up instructions](validation/README.md#reproduce-the-analysis) to
 
 ## Citation and sources
 
-Rudd MA. 2027. *[Early warnings of financing pressure at Strategy](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)*. Working paper, Futures Insight Research Ltd., January 1. [Replication materials](https://github.com/murrayrudd/strategy-financing-warnings). For replication, identify the commit used.
+Rudd MA. 2027. *[Early warnings of financing pressure at Strategy](manuscript/Rudd-Strategy-Financing-Warnings-2027-01-01.pdf)*. Working paper, version 2, Futures Insight Research Ltd., January 1. [Replication materials](https://github.com/murrayrudd/strategy-financing-warnings). For replication, identify the commit used. The [first version and its replication files](https://github.com/murrayrudd/strategy-financing-warnings/tree/096a7c57beff3f1d7168447a55e468dde3a7dc14) remain available.
 
 The [corporate register](S1/data/sec.csv) and [market data register](S1/data/market.csv) identify the primary sources. Earlier software and data retain their [original terms](S3/prior/combined_LICENSE_SCOPE.md) and [third-party notices](S3/prior/october_THIRD_PARTY_NOTICES.md). The historical Coin Metrics Community Data extract used for continuity checks is subject to [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).

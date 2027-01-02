@@ -1,0 +1,4 @@
+policy,matched,timely_inquiries_in_matched_set,median_unpaid_usd,median_transfer_usd,median_btc_sold,full_payments
+near,390,350,162600000,0,0,0
+release,390,350,0,162600000,0,390
+last_day,390,350,0,0,4681.9605623,390
